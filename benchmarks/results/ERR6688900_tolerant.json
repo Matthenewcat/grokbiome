@@ -1,0 +1,106 @@
+{
+  "run_accession": "ERR6688900",
+  "reads_processed": 21212,
+  "silva_best_aln800": {
+    "n": 20779,
+    "median": 0.9186,
+    "p10": 0.8723,
+    "p90": 0.9403,
+    "max": 0.9673,
+    "n_ge_0.9865": 0,
+    "n_ge_0.95": 375,
+    "n_ge_0.90": 15409,
+    "histogram": {
+      "0.80-0.85": 830,
+      "0.85-0.90": 4507,
+      "0.90-0.92": 5477,
+      "0.92-0.94": 7762,
+      "0.94-0.95": 1795,
+      "0.95-0.96": 355,
+      "0.96-0.97": 20,
+      "0.97-0.98": 0,
+      "0.98-0.99": 0,
+      "0.99-1.01": 0,
+      ">=1.01": 33
+    }
+  },
+  "cult_best_aln800": {
+    "n": 20779,
+    "median": 0.8578,
+    "p10": 0.8153,
+    "p90": 0.8913,
+    "max": 0.9526,
+    "n_ge_0.9865": 0,
+    "n_ge_0.95": 1,
+    "n_ge_0.90": 1246,
+    "histogram": {
+      "0.80-0.85": 6863,
+      "0.85-0.90": 11629,
+      "0.90-0.92": 969,
+      "0.92-0.94": 254,
+      "0.94-0.95": 22,
+      "0.95-0.96": 1,
+      "0.96-0.97": 0,
+      "0.97-0.98": 0,
+      "0.98-0.99": 0,
+      "0.99-1.01": 0,
+      ">=1.01": 1041
+    }
+  },
+  "strand_of_best_silva_hit": {
+    "-": 10573,
+    "+": 10592
+  },
+  "cult_reads_with_aln800": 20779,
+  "cult_identity_beats_silva": 125,
+  "before_strict_9865": {
+    "fraction_abundance_culturomics_species": 0.0,
+    "fraction_resolved_species": 0.0,
+    "fraction_resolved_genus": 0.0
+  },
+  "after_relative_window": {
+    "species_floor": 0.9,
+    "genus_floor": 0.85,
+    "window": 0.01,
+    "min_aligned_bp": 800,
+    "fraction_abundance_culturomics_species": 0.0006600037714501226,
+    "fraction_resolved_species": 0.0,
+    "fraction_resolved_genus": 0.0,
+    "top_resolved": []
+  },
+  "after_best_hit": {
+    "species_floor": 0.9,
+    "min_aligned_bp": 800,
+    "fraction_abundance_culturomics_species": 0.0009428625306430323,
+    "fraction_resolved_species": 0.0,
+    "fraction_resolved_genus": 0.0,
+    "top_resolved": [],
+    "note": "Best named hit at or above the floor, including when another species is within 1 percentage point."
+  },
+  "after_em_soft": {
+    "fraction_abundance_culturomics_species": 0.0008093097646247968,
+    "fraction_resolved_species": 0.00019644911970682569,
+    "top_resolved": [
+      [
+        "Clostridium saudiense",
+        3.1306604358349706
+      ],
+      [
+        "Alistipes obesi",
+        0.9249837696127144
+      ],
+      [
+        "Marseillibacter massiliensis",
+        0.11143452177350031
+      ]
+    ]
+  },
+  "chemistry": {
+    "flow_cell_in_ena_xml": null,
+    "basecaller_in_ena_xml": null,
+    "run_date": "2019-11-29",
+    "instrument_title": "GridION",
+    "median_phred_first_2000_ERR6688887": 18.87,
+    "inference": "R9.4.1-era. R10.4.1 was not available in November 2019. Basecaller is not named in the ENA record."
+  }
+}

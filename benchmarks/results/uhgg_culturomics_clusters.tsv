@@ -1,0 +1,219 @@
+representative	name	action	link	replacement	library_species
+MGYG000000034	Massilimaliae timonensis	drop	ani95		Massiliimalia timonensis
+MGYG000000036	Pseudoruminococcus massiliensis	replace	name	MGYG000106913	Pseudoruminococcus massiliensis
+MGYG000000044	Parabacteroides merdae	replace	name	MGYG000268913	Parabacteroides merdae
+MGYG000000047	Clostridium disporicum_A	replace	ani95	MGYG000268712	Clostridium jeddahitimonense
+MGYG000000068	Agathobaculum sp900291975	replace	ani95	MGYG000025721	Agathobaculum massiliense
+MGYG000000098	Bacteroides bouchesdurhonensis	drop	name		Bacteroides bouchesdurhonensis
+MGYG000000103	Bacilliculturomica massiliensis	drop	name		Bacilliculturomica massiliensis
+MGYG000000120	Peptoniphilus_A harei_A	replace	ani95	MGYG000027598	Peptoniphilus genitalis
+MGYG000000123	Blautia sp001304935	replace	ani95	MGYG000268342	Blautia caccae
+MGYG000000126	BX12 sp902363595	replace	ani95	MGYG000261458	Ihubacter massiliensis
+MGYG000000131	Anaerotruncus rubiinfantis	drop	name		Anaerotruncus rubiinfantis
+MGYG000000142	Blautia_A massiliensis	replace	ani95	MGYG000150137	Blautia massiliensis (ex Liu et al. 2021)
+MGYG000000148	Faecalimonas phoceensis	replace	ani95	MGYG000138892	Coprococcus phoceensis
+MGYG000000149	Clostridium saudiense	replace	name	MGYG000136636	Clostridium saudiense
+MGYG000000165	Extibacter muris	replace	ani95	MGYG000006836	Africanella massiliensis
+MGYG000000218	Acidaminococcus provencensis	replace	name	MGYG000006768	Acidaminococcus hominis
+MGYG000000221	Parabacteroides bouchesdurhonensis	drop	name		Parabacteroides bouchesdurhonensis
+MGYG000000240	Amedibacterium intestinale	replace	name	MGYG000248152	Amedibacterium intestinale
+MGYG000000313	Collinsella vaginalis	keep_mag	name		Collinsella vaginalis
+MGYG000000319	Pygmaiobacter massiliensis	keep_mag	name		Pygmaiobacter massiliensis
+MGYG000000601	Mobilibacterium timonense	keep_mag	name		Mobilibacterium timonense
+MGYG000000614	Parolsenella massiliensis	keep_mag	name		Parolsenella massiliensis
+MGYG000000652	Bacteroides togonis	keep_mag	name		Bacteroides togonis
+MGYG000000675	Bacteroides congonensis	keep_mag	name		Bacteroides congonensis
+MGYG000000757	Negativicoccus massiliensis	keep_mag	name		Negativicoccus massiliensis
+MGYG000000840		keep_mag	ani95		Sutterella massiliensis
+MGYG000000915	Clostridium nigeriense	keep_mag	name		Clostridium nigeriense
+MGYG000001014	Varibaculum timonense	keep_mag	name		Varibaculum timonense
+MGYG000001045	Enterocloster sp005845215	keep_mag	ani95		Lachnoclostridium urinimassiliense
+MGYG000001060	Dialister hominis	keep_mag	ani95		Dialister massiliensis
+MGYG000001164	Prevotella lascolaii	keep_mag	name		Leyella lascolaii
+MGYG000001177	Massilicoli timonensis	keep_mag	name		Massilicoli timonensis
+MGYG000001211	Porphyromonas sp900548415	keep_mag	ani95		Porphyromonas vaginalis
+MGYG000001236	Collinsella bouchesdurhonensis	keep_mag	name		Collinsella bouchesdurhonensis
+MGYG000001249	Collinsella provencensis	keep_mag	name		Collinsella provencensis
+MGYG000001311	Enterocloster sp000155435	replace	ani95	MGYG000052512	Clostridium pacaense
+MGYG000001387	Senegalimassilia anaerobia	replace	name	MGYG000106151	Senegalimassilia anaerobia
+MGYG000001403	Oceanobacillus massiliensis	drop	name		Oceanobacillus massiliensis
+MGYG000001404	Paenibacillus_L senegalensis	drop	ani95		Paenibacillus senegalensis
+MGYG000001405	Ferdinandcohnia timonensis	drop	ani95		Bacillus timonensis
+MGYG000001406.1	Kurthia massiliensis	drop	name		Kurthia massiliensis
+MGYG000001407	Clostridium_J senegalense	drop	ani95		Clostridium senegalense
+MGYG000001408	Brevibacterium senegalense	drop	name		Brevibacterium senegalense
+MGYG000001412	Robertmurraya massiliosenegalensis	drop	name		Robertmurraya massiliosenegalensis
+MGYG000001413	Enorma massiliensis	replace	name	MGYG000062954	Enorma massiliensis
+MGYG000001414	Peptoniphilus_E obesi	drop	ani95		Peptoniphilus obesi
+MGYG000001415	Alistipes communis	replace	name	MGYG000111782	Alistipes communis
+MGYG000001416	Cellulomonas massiliensis	drop	name		Cellulomonas massiliensis
+MGYG000001417	Noviherbaspirillum massiliense	drop	name		Noviherbaspirillum massiliense
+MGYG000001418	Aeromicrobium massiliense	drop	name		Aeromicrobium massiliense
+MGYG000001419	Timonella senegalensis	drop	name		Timonella senegalensis
+MGYG000001420	Alistipes senegalensis	replace	name	MGYG000254561	Alistipes senegalensis
+MGYG000001421	Dielma fastidiosa	replace	name	MGYG000021379	Dielma fastidiosa
+MGYG000001424	Anaerococcus senegalensis	drop	name		Anaerococcus senegalensis
+MGYG000001425	Peptoniphilus_A senegalensis	replace	ani95	MGYG000121472	Peptoniphilus senegalensis
+MGYG000001426	Phytobacter massiliensis	drop	name		Phytobacter massiliensis
+MGYG000001427	Enorma timonensis	replace	name	MGYG000057770	Enorma timonensis
+MGYG000001429	Alistipes_A ihumii	replace	ani95	MGYG000178838	Alistipes ihumii
+MGYG000001430	Holdemania massiliensis	replace	name	MGYG000143635	Holdemania massiliensis
+MGYG000001447	Prevotella oralis	replace	ani95	MGYG000025761	Prevotella phocaeensis
+MGYG000001449	Nosocomiicoccus massiliensis	drop	name		Nosocomiicoccus massiliensis
+MGYG000001450	Nesterenkonia massiliensis	drop	name		Nesterenkonia massiliensis
+MGYG000001451	Paenibacillus_A antibioticophila	drop	ani95		Paenibacillus antibioticophila
+MGYG000001452	Stoquefichus massiliensis	drop	ani95		Candidatus Stoquefichus massiliensis
+MGYG000001460	Romboutsia dakarensis	drop	ani95		Faecalimicrobium dakarense
+MGYG000001461	Bacteroides neonati	drop	name		Bacteroides neonati
+MGYG000001467	Clostridium_E jeddahense	replace	ani95	MGYG000168909	Faecalispora jeddahensis
+MGYG000001468	Blastococcus massiliensis	drop	ani95		Candidatus Blastococcus massiliensis
+MGYG000001469	Neobacillus jeddahensis	drop	name		Neobacillus jeddahensis
+MGYG000001470	Virgibacillus kapii	drop	ani95		Virgibacillus salexigens
+MGYG000001472	Oceanobacillus jeddahense	drop	name		Oceanobacillus jeddahensis
+MGYG000001473	Anaerosalibacter massiliensis	replace	name	MGYG000114799	Anaerosalibacter massiliensis
+MGYG000001474	Clostridium_J sp000821305	replace	ani95	MGYG000094776	Clostridium culturomicium
+MGYG000001475	Neobacillus rubiinfantis	drop	ani95		Bacillus rubiinfantis
+MGYG000001477	Clostridium_L amazonitimonense	drop	ani95		Clostridium amazonitimonense
+MGYG000001479	Clostridium_AA polynesiense	drop	ani95		Clostridium polynesiense
+MGYG000001480	Pauljensenia polynesiensis	drop	ani95		Actinomyces polynesiensis
+MGYG000001482	Planococcus massiliensis	drop	name		Planococcus massiliensis
+MGYG000001483	Arachnia massiliensis	drop	name		Tessaracoccus massiliensis
+MGYG000001484	Nigerium massiliense	drop	name		Nigerium massiliense
+MGYG000001485	Pseudomonas_E massiliensis	drop	ani95		Pseudomonas massiliensis
+MGYG000001486	Mobilicoccus massiliensis	drop	name		Mobilicoccus massiliensis
+MGYG000001487	Beduini massiliensis	drop	name		Beduini massiliensis
+MGYG000001488	Risungbinella massiliensis	drop	name		Risungbinella massiliensis
+MGYG000001491	Rubeoparvulum massiliense	drop	name		Rubeoparvulum massiliense
+MGYG000001492	Enterococcus_C massiliensis	drop	ani95		Enterococcus massiliensis
+MGYG000001494	Mesosutterella massiliensis	replace	ani95	MGYG000177891	Dakarella massiliensis
+MGYG000001495	Anaerococcus jeddahensis	replace	name	MGYG000078125	Anaerococcus jeddahensis
+MGYG000001497	Clostridium_F niameyense	drop	ani95		Clostridium niameyense
+MGYG000001498	Bacillus_BN testis	drop	ani95		Bacillus testis
+MGYG000001500	Lawsonibacter asaccharolyticus	replace	ani95	MGYG000006757	Clostridium phoceensis
+MGYG000001501	Bacillus_J andreraoultii	drop	ani95		Bacillus andreraoultii
+MGYG000001502	Intestinimonas massiliensis	replace	ani95	MGYG000188318	Intestinimonas massiliensis (ex Afouda et al. 2020)
+MGYG000001503	Fermentimonas caenicola	drop	ani95		Lascolabacillus massiliensis
+MGYG000001505	Kallipyga gabonensis	drop	name		Kallipyga gabonensis
+MGYG000001506	Neofamilia massiliensis	drop	name		Neofamilia massiliensis
+MGYG000001507	Paenibacillus ihuae	drop	name		Paenibacillus ihuae
+MGYG000001509	Flaviflexus massiliensis	drop	name		Flaviflexus massiliensis
+MGYG000001510	Numidum massiliense	drop	name		Numidum massiliense
+MGYG000001511	Massilibacterium senegalense	drop	name		Massilibacterium senegalense
+MGYG000001512	Coprobacter secundus	replace	ani95	MGYG000014127	Gabonia massiliensis
+MGYG000001513	Clostridium_P massiliamazoniense	drop	ani95		Clostridium massiliamazoniense
+MGYG000001514	Paenibacillus_A ihumii	drop	ani95		Paenibacillus ihumii
+MGYG000001515	Lagierella massiliensis	drop	name		Lagierella massiliensis
+MGYG000001518	Gorillibacterium timonense	drop	name		Gorillibacterium timonense
+MGYG000001519	Olsenella sp001457795	drop	ani95		Olsenella massiliensis
+MGYG000001520	Vitreoscilla massiliensis	drop	name		Vitreoscilla massiliensis
+MGYG000001521	Fenollaria timonensis	replace	name	MGYG000131240	Fenollaria timonensis
+MGYG000001522	Pauljensenia radingae_A	replace	ani95	MGYG000065064	Actinomyces ihuae
+MGYG000001523	Gracilibacillus massiliensis	drop	name		Gracilibacillus massiliensis
+MGYG000001524	RUG013 sp001486445	drop	ani95		Hugonella massiliensis
+MGYG000001525	Paenibacillus_A rubinfantis	replace	ani95	MGYG000286242	Paenibacillus rubeinfantis
+MGYG000001526	Paenibacillus_A senegalimassiliensis	drop	ani95		Paenibacillus senegalimassiliensis
+MGYG000001527	Fournierella massiliensis	replace	name	MGYG000018611	Allofournierella massiliensis
+MGYG000001528	Mediterraneibacter massiliensis	drop	name		Mediterraneibacter massiliensis
+MGYG000001529	Gabonibacter massiliensis	drop	name		Gabonibacter massiliensis
+MGYG000001530	Anaerococcus rubeinfantis	drop	name		Anaerococcus rubeinfantis
+MGYG000001532	Peptoniphilus_A phoceensis	drop	ani95		Peptoniphilus timonensis
+MGYG000001534	Xanthomonas_B massiliensis	drop	ani95		Xanthomonas massiliensis
+MGYG000001535	Paenibacillus_A phocaensis	drop	ani95		Paenibacillus phocaeensis
+MGYG000001536	Enterobacter_A timonensis	drop	ani95		Pseudenterobacter timonensis
+MGYG000001537	Cellulomonas timonensis	drop	name		Cellulomonas timonensis
+MGYG000001538	Collinsella ihuae	drop	name		Collinsella ihumii
+MGYG000001539	Acutalibacter timonensis	replace	name	MGYG000071728	Neglectibacter timonensis
+MGYG000001540	Corynebacterium provencense	drop	name		Corynebacterium provencense
+MGYG000001541	Murdochiella massiliensis	replace	name	MGYG000010148	Murdochiella massiliensis
+MGYG000001544	Corynebacterium bouchesdurhonense	drop	name		Corynebacterium bouchesdurhonense
+MGYG000001545	Olegusella massiliensis	replace	name	MGYG000152137	Olegusella massiliensis
+MGYG000001546	Alistipes provencensis	replace	name	MGYG000057323	Alistipes provencensis
+MGYG000001547	Emergencia timonensis	replace	name	MGYG000006320	Emergencia timonensis
+MGYG000001548	Paenibacillus_A tuaregi	drop	ani95		Paenibacillus tuaregi
+MGYG000001549	Gracilibacillus phocaeensis	drop	name		Gracilibacillus timonensis
+MGYG000001550	Christensenella timonensis	drop	name		Christensenella timonensis
+MGYG000001551	Odoribacter massiliensis	replace	name	MGYG000160449	Culturomica massiliensis
+MGYG000001553	Clostridium_P mediterraneense	drop	ani95		Clostridium mediterraneense
+MGYG000001554	Corynebacterium phoceense	drop	name		Corynebacterium phoceense
+MGYG000001555	Fusobacterium massiliense	drop	name		Fusobacterium massiliense
+MGYG000001556	Acidaminococcus massiliensis	replace	name	MGYG000283307	Acidaminococcus massiliensis
+MGYG000001557	F0040 sp900095835	drop	ani95		Ihuprevotella massiliensis
+MGYG000001558	Streptococcus timonensis	drop	name		Streptococcus timonensis
+MGYG000001559	Anaeroglobus massiliensis	replace	name	MGYG000193601	Megasphaera coli
+MGYG000001560	Massilioclostridium coli	drop	name		Massilioclostridium coli
+MGYG000001561	Caecibacter massiliensis	replace	name	MGYG000064147	Caecibacter massiliensis
+MGYG000001562	Alistipes timonensis	replace	name	MGYG000006596	Alistipes timonensis
+MGYG000001563	Murdochiella vaginalis	drop	name		Murdochiella vaginalis
+MGYG000001591	Parabacteroides timonensis	keep_mag	name		Parabacteroides timonensis
+MGYG000001607	Dorea_B phocaeensis	keep_mag	ani95		Dorea phocaeensis
+MGYG000001611	Phocea massiliensis	keep_mag	ani95		Merdimmobilis hominis
+MGYG000001639	Haloferax massiliensis	drop	name		Haloferax massiliensis
+MGYG000001695	Megasphaera massiliensis	replace	name	MGYG000053468	Megasphaera massiliensis
+MGYG000001699	Clostridium_J ihumii	drop	ani95		Clostridium ihumii
+MGYG000001701	Corynebacterium afermentans	drop	ani95		Corynebacterium ihumii
+MGYG000001750	Phocaeicola ilei	keep_mag	name		Bacteroides ilei
+MGYG000002033	Parabacteroides massiliensis	keep_mag	name		Parabacteroides massiliensis
+MGYG000002101	Sutterella seckii_A	keep_mag	ani95		Sutterella seckii
+MGYG000002108	Prevotella sp900290275	keep_mag	ani95		Prevotella merdae
+MGYG000002161	Methanomassiliicoccus luminyensis	drop	name		Methanomassiliicoccus luminyensis
+MGYG000002202	Massilistercora timonensis	keep_mag	name		Massilistercora timonensis
+MGYG000002284	Megamonas funiformis	replace	name	MGYG000156592	Megamonas funiformis
+MGYG000002300	Bacteroides cutis	replace	name	MGYG000005074	Bacteroides cutis
+MGYG000002306	Mycobacterium avium	drop	ani95		Mycobacterium timonense
+MGYG000002309	Kurthia senegalensis	drop	name		Kurthia senegalensis
+MGYG000002310	Microvirga massiliensis	drop	name		Microvirga massiliensis
+MGYG000002314	Brevibacillus_C massiliensis	drop	ani95		Brevibacillus massiliensis
+MGYG000002317	Peptoniphilus_A grossensis	replace	ani95	MGYG000136144	Peptoniphilus grossensis
+MGYG000002318	Kallipyga massiliensis	replace	name	MGYG000169016	Kallipyga massiliensis
+MGYG000002371	Tidjanibacter inops_A	replace	ani95	MGYG000006587	Tidjanibacter massiliensis
+MGYG000002394	Prevotella rara	replace	ani95	MGYG000006986	Prevotella marseillensis
+MGYG000002402	Clostridium_H massiliodielmoense	drop	ani95		Clostridium massiliodielmoense
+MGYG000002405	Olsenella_E timonensis	replace	ani95	MGYG000080166	Olsenella timonensis
+MGYG000002406	Corynebacterium pacaense	drop	name		Corynebacterium pacaense
+MGYG000002408	Bacillus_BD tuaregi	drop	ani95		Bacillus tuaregi
+MGYG000002409	Gordonibacter massiliensis	drop	name		Gordonibacter massiliensis
+MGYG000002410	Harryflintia acetispora	replace	ani95	MGYG000117426	Provencibacterium massiliense
+MGYG000002412	Prevotellamassilia timonensis	replace	name	MGYG000110161	Prevotellamassilia timonensis
+MGYG000002413	Arabia massiliensis	drop	name		Arabia massiliensis
+MGYG000002417	Lachnoclostridium_A edouardi	drop	ani95		Lachnoclostridium edouardi
+MGYG000002418	Parabacteroides chinchillae	drop	ani95		Parabacteroides provencensis
+MGYG000002419	Phoenicibacter congonensis	replace	name	MGYG000051103	Phoenicibacter congonensis
+MGYG000002420	Clostridium_E merdae	drop	ani95		Clostridium merdae
+MGYG000002437	Blautia hominis	replace	ani95	MGYG000238133	Blautia marasmi
+MGYG000002453	Akkermansia muciniphila_B	replace	ani95	MGYG000203949	Akkermansia massiliensis
+MGYG000002465	Yersinia massiliensis	drop	name		Yersinia massiliensis
+MGYG000002546	Neobittarella massiliensis	drop	ani95		Neobittarella massiliensis (ex Bilen et al. 2018)
+MGYG000002558	Prevotella sp900540415	keep_mag	ani95		Marseilla massiliensis
+MGYG000002563	Romboutsia timonensis	keep_mag	name		Romboutsia timonensis
+MGYG000002597	Mobilibacterium timonense	keep_mag	name		Mobilibacterium timonense
+MGYG000002621	Bacteroides ndongoniae	keep_mag	name		Bacteroides ndongoniae
+MGYG000002625	Negativibacillus massiliensis	keep_mag	name		Negativibacillus massiliensis
+MGYG000002815	Anaerococcus prevotii_A	keep_mag	ani95		Anaerococcus vaginimassiliensis
+MGYG000002945	Bariatricus massiliensis	keep_mag	name		Bariatricus massiliensis
+MGYG000002959	Peptoniphilus_A lacydonensis	keep_mag	ani95		Peptoniphilus lacydonensis
+MGYG000003318	Duodenibacillus massiliensis	keep_mag	name		Duodenibacillus massiliensis
+MGYG000003378	Chimaeribacter arupi	keep_mag	ani95		Nissabacter archeti
+MGYG000003477	Acidaminococcus timonensis	keep_mag	name		Acidaminococcus timonensis
+MGYG000003620	Bulleidia massiliensis_B	keep_mag	ani95		Anaerolactibacter massiliensis
+MGYG000003684	Eisenbergiella massiliensis	replace	name	MGYG000049805	Eisenbergiella massiliensis
+MGYG000003686	ER4 sp000765235	replace	ani95	MGYG000039365	Marseillibacter massiliensis
+MGYG000003715	Muricomes sp900604355	keep_mag	ani95		Luxibacter massiliensis
+MGYG000003721	Peptoniphilus_C urinimassiliensis	keep_mag	ani95		Aedoeadaptatus urinae
+MGYG000003748	Alterileibacterium massiliense	keep_mag	name		Alterileibacterium massiliense
+MGYG000003751	Peptoniphilus_A raoultii	keep_mag	ani95		Peptoniphilus raoultii
+MGYG000003755	Arcanobacterium_A urinimassiliense	keep_mag	ani95		Arcanobacterium urinimassiliense
+MGYG000003756	Varibaculum massiliense	keep_mag	name		Varibaculum massiliense
+MGYG000003763	Prevotella brunnea	keep_mag	ani95		Prevotella rectalis
+MGYG000003775	Ezakiella massiliensis	keep_mag	name		Ezakiella massiliensis
+MGYG000003795	Anaeroglobus sp900240295	keep_mag	ani95		Megasphaera vaginalis
+MGYG000003800		keep_mag	ani95		Mobiluncus massiliensis
+MGYG000003808	Pauljensenia culturomici	keep_mag	ani95		Actinomyces culturomici
+MGYG000004019	Bacteroides massiliensis_A	keep_mag	ani95		Mediterranea massiliensis
+MGYG000004268	Pauljensenia bouchesdurhonensis	keep_mag	ani95		Actinomyces bouchesdurhonensis
+MGYG000004314	Varibaculum timonense	keep_mag	name		Varibaculum timonense
+MGYG000004419	Collinsella phocaeensis	keep_mag	name		Collinsella phocaeensis
+MGYG000004479	Phocaeicola mediterraneensis	keep_mag	name		Phocaeicola mediterraneensis
+MGYG000004617	Olsenella_E provencensis	keep_mag	ani95		Thermophilibacter provencensis
+MGYG000004618	Anaerotruncus massiliensis	keep_mag	ani95		Anaerotruncus massiliensis (ex Togo et al. 2026)
+MGYG000004821	Limosilactobacillus timonensis	keep_mag	name		[Lactobacillus] timonensis
+MGYG000004856	Raoultibacter timonensis	keep_mag	name		Raoultibacter timonensis

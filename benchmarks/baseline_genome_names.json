@@ -1,0 +1,19 @@
+[
+  {"accession": "GCF_000005845.2", "name": "Escherichia coli"},
+  {"accession": "GCF_000154385.1", "name": "Faecalibacterium prausnitzii"},
+  {"accession": "GCF_000025985.1", "name": "Bacteroides fragilis"},
+  {"accession": "GCF_044361425.1", "name": "Bacteroides uniformis"},
+  {"accession": "GCF_000020225.1", "name": "Akkermansia muciniphila"},
+  {"accession": "GCF_017132755.1", "name": "Bifidobacterium longum"},
+  {"accession": "GCF_900537995.1", "name": "Roseburia intestinalis"},
+  {"accession": "GCF_000020605.1", "name": "Agathobacter rectalis"},
+  {"accession": "GCF_000393015.1", "name": "Enterococcus faecalis"},
+  {"accession": "GCF_000013285.1", "name": "Clostridium perfringens"},
+  {"accession": "GCF_928721825.1", "name": "Ruminococcus bromii"},
+  {"accession": "GCF_000010425.1", "name": "Bifidobacterium adolescentis"},
+  {"accession": "GCF_010509075.1", "name": "Collinsella aerofaciens"},
+  {"accession": "GCF_000154465.1", "name": "Alistipes putredinis"},
+  {"accession": "GCF_000012845.1", "name": "Parabacteroides distasonis"},
+  {"accession": "GCF_000253315.1", "name": "Streptococcus salivarius"},
+  {"accession": "GCF_000012825.1", "name": "Phocaeicola vulgatus"}
+]

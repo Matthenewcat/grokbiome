@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "grokbiome"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: Million
+    given-names: Matthieu
+    affiliation: "IHU Méditerranée Infection, Marseille, France"
+repository-code: "https://github.com/Matthenewcat/grokbiome"
+version: 0.0.0
+date-released: 2026-12-06
+keywords:
+  - microbiome
+  - culturomics
+  - 16S
+  - metagenomics
+abstract: >-
+  grokbiome annotates microbiome profiles with a sourced culturomics reference
+  and optional narrative explanations from the Grok API. Counts and percentages
+  are computed by the code. A software license has not been chosen yet.

@@ -1,0 +1,40 @@
+{
+  "retrieved": "2026-12-06",
+  "requested_but_unverified": [
+    {
+      "name": "Sporosarcina massiliensis",
+      "result": "not added",
+      "evidence": [
+        "LPSN https://lpsn.dsmz.de/species/sporosarcina-massiliensis returned HTTP 404",
+        "NCBI Nucleotide organism query returned 0 records",
+        "Europe PMC exact-phrase search returned 0 hits",
+        "PubMed hits for the unquoted words were Lysinibacillus massiliensis (PMID 22140163) and an unrelated calcite paper (PMID 20467254)"
+      ]
+    }
+  ],
+  "seen_but_not_included": [
+    {
+      "name": "Anaerostipes stercorihominis",
+      "pmid": "42704660",
+      "reason": "2026 faecal culturomics species, but the protologue type strain is JCM 38261 / DSM 121506, not a CSUR or Marseille-P/Q/QA strain."
+    },
+    {
+      "name": "Magnetovibrio massiliensis",
+      "pmid": "41979048",
+      "reason": "Marine magnetotactic isolate from the Pointe Rouge marina, not an IHU human culturomics Marseille-P/Q/QA or CSUR type strain."
+    },
+    {
+      "name": "Akkermansia massiliensis",
+      "pmid": "39421258",
+      "reason": "2024 review of an emerging Akkermansia species, not a new IHU culturomics protologue identified in this search."
+    }
+  ],
+  "searches": [
+    "PubMed 2024-2026: Million M plus new species/culturomics; Sarr plus Senegal/milk; NMNI sp. nov. titles; IJSEM and Archives of Microbiology massiliensis/culturomics; Antonie van Leeuwenhoek Marseille/culturomics.",
+    "NMNI 2024-2026 titles that matched Marseille/culturomics wording were Expressions of Concern on earlier announcements, not new species.",
+    "Europe PMC exact phrases Marseille-QA0830, Marseille-QA0332, Marseille-QA1073, and Clostridium niakharense.",
+    "NCBI Assembly query for Marseille-QA as an organism field returned 0 hits; the three Marseille-QA assemblies were recovered from author-supplied and preprint accessions.",
+    "No peer-reviewed Clostridium niakharense record in PubMed or LPSN on this date.",
+    "SSRN preprint DOI 10.2139/ssrn.6136416 was not returned by PubMed or Europe PMC and is not stored as a verified identifier."
+  ]
+}

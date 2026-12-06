@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "run_accession": "DRR396878",
+  "mode": "16s",
+  "platform": "illumina",
+  "chemistry_threshold": "illumina",
+  "species_identity_threshold": 0.9865,
+  "genus_identity_threshold": 0.945,
+  "min_aligned_bp": 200,
+  "reads_processed": 100000,
+  "median_read_length": 301,
+  "region_label_from_median_length": "likely-V4",
+  "fraction_abundance_culturomics_species": 0.00185,
+  "fraction_resolved_species": 0.00019,
+  "fraction_resolved_genus": 0.00018,
+  "top_culturomics_species_resolved": [
+    [
+      "Lachnoclostridium edouardi",
+      16
+    ],
+    [
+      "Parabacteroides timonensis",
+      2
+    ],
+    [
+      "Amedibacterium intestinale",
+      1
+    ]
+  ],
+  "runtime_seconds": 52.8,
+  "max_rss_kb": 3916416,
+  "baseline": "SILVA 138.2 SSURef NR99 plus bundled culturomics type-strain 16S"
+}

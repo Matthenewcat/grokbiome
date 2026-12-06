@@ -1,0 +1,52 @@
+{
+  "status": "ok",
+  "run_accession": "SRR14860071",
+  "mode": "shotgun",
+  "platform": "illumina",
+  "identity_threshold": 0.95,
+  "min_aligned_bp": 50,
+  "reads_processed": 2393010,
+  "fraction_abundance_culturomics_species": 0.00716503483061082,
+  "fraction_resolved_species": 0.005408251532588664,
+  "fraction_resolved_genus": 0.005408251532588664,
+  "fraction_resolved_bases": null,
+  "top_culturomics_species_resolved": [
+    [
+      "Collinsella vaginalis",
+      1181
+    ],
+    [
+      "Coprococcus phoceensis",
+      1170
+    ],
+    [
+      "Lachnoclostridium edouardi",
+      1066
+    ],
+    [
+      "Blautia phocaeensis",
+      645
+    ],
+    [
+      "Lachnoclostridium urinimassiliense",
+      530
+    ],
+    [
+      "Streptococcus bouchesdurhonensis",
+      527
+    ],
+    [
+      "Enterococcus mediterraneensis",
+      460
+    ],
+    [
+      "Neobacillus camarae",
+      394
+    ]
+  ],
+  "runtime_seconds": 62.9,
+  "max_rss_kb": 11639416,
+  "baseline": "17 RefSeq assemblies for the species in benchmarks baseline SOURCES.tsv; not full GTDB",
+  "culturomics_assemblies_fasta": "benchmarks/cache/work/culturomics_genomes.fna",
+  "bases_resolved_note": "Base-weighted fraction was not computed; reads were counted equally."
+}

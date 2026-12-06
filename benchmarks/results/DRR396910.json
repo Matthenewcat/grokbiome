@@ -1,0 +1,53 @@
+{
+  "status": "ok",
+  "run_accession": "DRR396910",
+  "mode": "16s",
+  "platform": "illumina",
+  "chemistry_threshold": "illumina",
+  "species_identity_threshold": 0.9865,
+  "genus_identity_threshold": 0.945,
+  "min_aligned_bp": 200,
+  "reads_processed": 100000,
+  "median_read_length": 301,
+  "region_label_from_median_length": "likely-V4",
+  "fraction_abundance_culturomics_species": 0.03297,
+  "fraction_resolved_species": 0.00368,
+  "fraction_resolved_genus": 0.00362,
+  "top_culturomics_species_resolved": [
+    [
+      "Dialister massiliensis",
+      222
+    ],
+    [
+      "Alistipes massiliensis",
+      61
+    ],
+    [
+      "Dakarella massiliensis",
+      20
+    ],
+    [
+      "Thermophilibacter provencensis",
+      19
+    ],
+    [
+      "Collinsella bouchesdurhonensis",
+      13
+    ],
+    [
+      "Megamonas funiformis",
+      13
+    ],
+    [
+      "Megasphaera massiliensis",
+      8
+    ],
+    [
+      "Oscillibacter massiliensis",
+      5
+    ]
+  ],
+  "runtime_seconds": 51.5,
+  "max_rss_kb": 3906372,
+  "baseline": "SILVA 138.2 SSURef NR99 plus bundled culturomics type-strain 16S"
+}

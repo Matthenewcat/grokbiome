@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+data/genomes/
+src/grokbiome/data/genomes/
+.cache/
+benchmarks/cache/
+benchmarks/work/
+
+data/validation_lists/.cache/
+data/teams/.cache/

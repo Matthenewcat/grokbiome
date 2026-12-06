@@ -1,0 +1,100 @@
+team	species	field	old	new	evidence
+IHUMI	Peptoniphilus senegalensis	type strain		CSUR P154; DSM 25694	type-strain sentence; table was empty
+IHUMI	Megasphaera vaginalis	16S accession		PQ771695	Megasphaera vaginalis (ex Bordigoni et al. 2020) strain Marseille-P4857 16S ribosomal RNA gene, partial sequence
+IHUMI	Megasphaera vaginalis	16S date		2025-01-09	ENA first_public of PQ771695
+IHUMI	Megasphaera vaginalis	culturomics_flag	ambiguous	yes	ENA first_public of PQ771695; title strain matches the library or a Marseille/CSUR designation
+CLAVEL	Enterorhabdus mucosicola	type strain		DSM 19490; CCUG 54980	type-strain sentence; table was empty
+SEOUL	Selenobaculum gbiensis	type strain		KCTC 25622; JCM 36070	type-strain sentence; table was empty
+BGI	Faecalibacterium longum	type strain		CGMCC 1.5206; DSM 103434	type-strain sentence; table was empty
+LIU	Pararoseburia lenta	type strain		CGMCC 1.32469; KCTC 15957	type-strain sentence; table was empty
+LIU	Amedibacillus hominis	type strain		CGMCC 1.17903; KCTC 25346	type-strain sentence; table was empty
+LIU	Lientehia hominis	type strain		CGMCC 1.17933; KCTC 25355	type-strain sentence; table was empty
+LIU	Paraeggerthella hominis	type strain		CGMCC 1.17915; KCTC 25350	type-strain sentence; table was empty
+LIU	Merdimmobilis hominis	type strain		CGMCC 1.17902; KCTC 25345	type-strain sentence; table was empty
+BAE	Anaerostipes hominis	16S accession		KY703633	Anaerostipes hominis (ex Lee et al. 2021) strain BG01 16S ribosomal RNA gene, partial sequence
+BAE	Anaerostipes hominis	16S date		2017-03-15	ENA first_public of KY703633
+KRIBB	Collinsella acetigenes	type strain		KCTC 15847; CCUG 73987	type-strain sentence; table was empty
+IHUMI	Megasphaera vaginalis	id_all		IHUMI-0405
+IHUMI	Megasphaera vaginalis	id_culturomics		IHUMI-C-0375
+BAE	Anaerostipes hominis	id_all		BAE-0002
+BAE	Bacteroides faecis	id_all	BAE-0002	BAE-0003
+BAE	Blautia faecis	id_all	BAE-0003	BAE-0004
+BAE	Ruminococcus faecis	id_all	BAE-0004	BAE-0005
+BAE	Blautia hominis	id_all	BAE-0005	BAE-0006
+BAE	Bifidobacterium stercoris	id_all	BAE-0006	BAE-0007
+IHUMI	Candidatus Blastococcus massiliensis	type strain		AP3; CSUR P0579	CSUR page https://csur.ihu-medinfection.com/boutique/bacteria/groupe-2/blastococcus-massiliensis-csur-p0579%e1%b5%80/
+IHUMI	Candidatus Streptomyces massiliensis	type strain		AP10 T; CSUR P0203	CSUR page https://csur.ihu-medinfection.com/boutique/bacteria/groupe-2/streptomyces-massiliensis-csur-p0203%e1%b5%80/
+IHUMI	Aedoeadaptatus coli	reference doi		10.1007/s00203-022-03044-z	CSUR reference field on https://csur.ihu-medinfection.com/boutique/bacteria/groupe-1/peptoniphilus-colimassiliensis-csur-p3761%e1%b5%80/
+IHUMI	Neoactinobaculum massiliense	16S accession		LS999995	CSUR page https://csur.ihu-medinfection.com/boutique/bacteria/groupe-2/neoactinobaculum-massiliense-csur-p6182%e1%b5%80/; ENA: Actinomycetaceae bacterium Marseille-P6182 partial 16S rRNA gene, strain Marseille-P6182
+IHUMI	Neoactinobaculum massiliense	16S date		2018-10-22	ENA first_public of LS999995
+IHUMI	Neoactinobaculum massiliense	culturomics_flag	ambiguous	yes	ENA first_public of LS999995; accession printed on https://csur.ihu-medinfection.com/boutique/bacteria/groupe-2/neoactinobaculum-massiliense-csur-p6182%e1%b5%80/
+IHUMI	Neoactinobaculum massiliense	type strain		Marseille-P6182T; CSUR P6182	CSUR page https://csur.ihu-medinfection.com/boutique/bacteria/groupe-2/neoactinobaculum-massiliense-csur-p6182%e1%b5%80/
+IHUMI	Neoactinobaculum massiliense	reference doi		10.1016/j.nmni.2019.100611	CSUR reference field on https://csur.ihu-medinfection.com/boutique/bacteria/groupe-2/neoactinobaculum-massiliense-csur-p6182%e1%b5%80/
+IHUMI	Neoactinobaculum massiliense	id_all		IHUMI-0373	renumber after a CSUR 16S date
+IHUMI	Varibaculum vaginae	id_all	IHUMI-0373	IHUMI-0374	renumber after a CSUR 16S date
+IHUMI	Clostridium transplantifaecale	id_all	IHUMI-0374	IHUMI-0375	renumber after a CSUR 16S date
+IHUMI	Prevotella marseillensis	id_all	IHUMI-0375	IHUMI-0376	renumber after a CSUR 16S date
+IHUMI	Raoultibacter phocaeensis	id_all	IHUMI-0376	IHUMI-0377	renumber after a CSUR 16S date
+IHUMI	Heyndrickxia faecalis	id_all	IHUMI-0377	IHUMI-0378	renumber after a CSUR 16S date
+IHUMI	Halobacillus ihumii	id_all	IHUMI-0378	IHUMI-0379	renumber after a CSUR 16S date
+IHUMI	Bhargavaea massiliensis	id_all	IHUMI-0379	IHUMI-0380	renumber after a CSUR 16S date
+IHUMI	Dietzia massiliensis	id_all	IHUMI-0380	IHUMI-0381	renumber after a CSUR 16S date
+IHUMI	Virgibacillus ihumii	id_all	IHUMI-0381	IHUMI-0382	renumber after a CSUR 16S date
+IHUMI	Aeromicrobium phoceense	id_all	IHUMI-0382	IHUMI-0383	renumber after a CSUR 16S date
+IHUMI	Corynebacterium haematomassiliense	id_all	IHUMI-0383	IHUMI-0384	renumber after a CSUR 16S date
+IHUMI	Corynebacterium incognitum	id_all	IHUMI-0384	IHUMI-0385	renumber after a CSUR 16S date
+IHUMI	Chryseobacterium manosquense	id_all	IHUMI-0385	IHUMI-0386	renumber after a CSUR 16S date
+IHUMI	Microvirga mediterraneensis	id_all	IHUMI-0386	IHUMI-0387	renumber after a CSUR 16S date
+IHUMI	Campylobacter massiliensis	id_all	IHUMI-0387	IHUMI-0388	renumber after a CSUR 16S date
+IHUMI	Mixta mediterraneensis	id_all	IHUMI-0388	IHUMI-0389	renumber after a CSUR 16S date
+IHUMI	Brachybacterium epidermidis	id_all	IHUMI-0389	IHUMI-0390	renumber after a CSUR 16S date
+IHUMI	Kingella bonacorsii	id_all	IHUMI-0390	IHUMI-0391	renumber after a CSUR 16S date
+IHUMI	Catonella massiliensis	id_all	IHUMI-0391	IHUMI-0392	renumber after a CSUR 16S date
+IHUMI	Capnocytophaga bilenii	id_all	IHUMI-0392	IHUMI-0393	renumber after a CSUR 16S date
+IHUMI	Buttiauxella massiliensis	id_all	IHUMI-0393	IHUMI-0394	renumber after a CSUR 16S date
+IHUMI	Leucobacter manosquensis	id_all	IHUMI-0394	IHUMI-0395	renumber after a CSUR 16S date
+IHUMI	Microbacterium tenebrionis	id_all	IHUMI-0395	IHUMI-0396	renumber after a CSUR 16S date
+IHUMI	Candidatus Nanopusillus massiliensis	id_all	IHUMI-0396	IHUMI-0397	renumber after a CSUR 16S date
+IHUMI	Akkermansia massiliensis	id_all	IHUMI-0397	IHUMI-0398	renumber after a CSUR 16S date
+IHUMI	Mediannikoviicoccus vaginalis	id_all	IHUMI-0398	IHUMI-0399	renumber after a CSUR 16S date
+IHUMI	Streptococcus bouchesdurhonensis	id_all	IHUMI-0399	IHUMI-0400	renumber after a CSUR 16S date
+IHUMI	Cellulomonas endometrii	id_all	IHUMI-0400	IHUMI-0401	renumber after a CSUR 16S date
+IHUMI	Mobiluncus massiliensis	id_all	IHUMI-0401	IHUMI-0402	renumber after a CSUR 16S date
+IHUMI	Peptoniphilus genitalis	id_all	IHUMI-0402	IHUMI-0403	renumber after a CSUR 16S date
+IHUMI	Porphyromonas vaginalis	id_all	IHUMI-0403	IHUMI-0404	renumber after a CSUR 16S date
+IHUMI	Mycolicibacterium phocaicum	id_all	IHUMI-0404	IHUMI-0405	renumber after a CSUR 16S date
+IHUMI	Megasphaera vaginalis	id_all	IHUMI-0405	IHUMI-0406	renumber after a CSUR 16S date
+IHUMI	Neoactinobaculum massiliense	id_culturomics		IHUMI-C-0343	renumber after a CSUR 16S date
+IHUMI	Varibaculum vaginae	id_culturomics	IHUMI-C-0343	IHUMI-C-0344	renumber after a CSUR 16S date
+IHUMI	Clostridium transplantifaecale	id_culturomics	IHUMI-C-0344	IHUMI-C-0345	renumber after a CSUR 16S date
+IHUMI	Prevotella marseillensis	id_culturomics	IHUMI-C-0345	IHUMI-C-0346	renumber after a CSUR 16S date
+IHUMI	Raoultibacter phocaeensis	id_culturomics	IHUMI-C-0346	IHUMI-C-0347	renumber after a CSUR 16S date
+IHUMI	Heyndrickxia faecalis	id_culturomics	IHUMI-C-0347	IHUMI-C-0348	renumber after a CSUR 16S date
+IHUMI	Halobacillus ihumii	id_culturomics	IHUMI-C-0348	IHUMI-C-0349	renumber after a CSUR 16S date
+IHUMI	Bhargavaea massiliensis	id_culturomics	IHUMI-C-0349	IHUMI-C-0350	renumber after a CSUR 16S date
+IHUMI	Dietzia massiliensis	id_culturomics	IHUMI-C-0350	IHUMI-C-0351	renumber after a CSUR 16S date
+IHUMI	Virgibacillus ihumii	id_culturomics	IHUMI-C-0351	IHUMI-C-0352	renumber after a CSUR 16S date
+IHUMI	Aeromicrobium phoceense	id_culturomics	IHUMI-C-0352	IHUMI-C-0353	renumber after a CSUR 16S date
+IHUMI	Corynebacterium haematomassiliense	id_culturomics	IHUMI-C-0353	IHUMI-C-0354	renumber after a CSUR 16S date
+IHUMI	Corynebacterium incognitum	id_culturomics	IHUMI-C-0354	IHUMI-C-0355	renumber after a CSUR 16S date
+IHUMI	Chryseobacterium manosquense	id_culturomics	IHUMI-C-0355	IHUMI-C-0356	renumber after a CSUR 16S date
+IHUMI	Microvirga mediterraneensis	id_culturomics	IHUMI-C-0356	IHUMI-C-0357	renumber after a CSUR 16S date
+IHUMI	Campylobacter massiliensis	id_culturomics	IHUMI-C-0357	IHUMI-C-0358	renumber after a CSUR 16S date
+IHUMI	Mixta mediterraneensis	id_culturomics	IHUMI-C-0358	IHUMI-C-0359	renumber after a CSUR 16S date
+IHUMI	Brachybacterium epidermidis	id_culturomics	IHUMI-C-0359	IHUMI-C-0360	renumber after a CSUR 16S date
+IHUMI	Kingella bonacorsii	id_culturomics	IHUMI-C-0360	IHUMI-C-0361	renumber after a CSUR 16S date
+IHUMI	Catonella massiliensis	id_culturomics	IHUMI-C-0361	IHUMI-C-0362	renumber after a CSUR 16S date
+IHUMI	Capnocytophaga bilenii	id_culturomics	IHUMI-C-0362	IHUMI-C-0363	renumber after a CSUR 16S date
+IHUMI	Buttiauxella massiliensis	id_culturomics	IHUMI-C-0363	IHUMI-C-0364	renumber after a CSUR 16S date
+IHUMI	Leucobacter manosquensis	id_culturomics	IHUMI-C-0364	IHUMI-C-0365	renumber after a CSUR 16S date
+IHUMI	Microbacterium tenebrionis	id_culturomics	IHUMI-C-0365	IHUMI-C-0366	renumber after a CSUR 16S date
+IHUMI	Candidatus Nanopusillus massiliensis	id_culturomics	IHUMI-C-0366	IHUMI-C-0367	renumber after a CSUR 16S date
+IHUMI	Akkermansia massiliensis	id_culturomics	IHUMI-C-0367	IHUMI-C-0368	renumber after a CSUR 16S date
+IHUMI	Mediannikoviicoccus vaginalis	id_culturomics	IHUMI-C-0368	IHUMI-C-0369	renumber after a CSUR 16S date
+IHUMI	Streptococcus bouchesdurhonensis	id_culturomics	IHUMI-C-0369	IHUMI-C-0370	renumber after a CSUR 16S date
+IHUMI	Cellulomonas endometrii	id_culturomics	IHUMI-C-0370	IHUMI-C-0371	renumber after a CSUR 16S date
+IHUMI	Mobiluncus massiliensis	id_culturomics	IHUMI-C-0371	IHUMI-C-0372	renumber after a CSUR 16S date
+IHUMI	Peptoniphilus genitalis	id_culturomics	IHUMI-C-0372	IHUMI-C-0373	renumber after a CSUR 16S date
+IHUMI	Porphyromonas vaginalis	id_culturomics	IHUMI-C-0373	IHUMI-C-0374	renumber after a CSUR 16S date
+IHUMI	Mycolicibacterium phocaicum	id_culturomics	IHUMI-C-0374	IHUMI-C-0375	renumber after a CSUR 16S date
+IHUMI	Megasphaera vaginalis	id_culturomics	IHUMI-C-0375	IHUMI-C-0376	renumber after a CSUR 16S date

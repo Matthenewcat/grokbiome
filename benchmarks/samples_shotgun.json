@@ -1,0 +1,12 @@
+[
+  {"run_accession": "SRR14860069", "platform": "illumina", "fastq": "sub/SRR14860069.fastq"},
+  {"run_accession": "SRR14860070", "platform": "illumina", "fastq": "sub/SRR14860070.fastq"},
+  {"run_accession": "SRR14860071", "platform": "illumina", "fastq": "sub/SRR14860071.fastq"},
+  {"run_accession": "SRR14860074", "platform": "illumina", "fastq": "sub/SRR14860074.fastq"},
+  {"run_accession": "SRR14860174", "platform": "illumina", "fastq": "sub/SRR14860174.fastq"},
+  {"run_accession": "SRR16329001", "platform": "nanopore", "fastq": "sub/SRR16329001.fastq"},
+  {"run_accession": "SRR16328990", "platform": "nanopore", "fastq": "sub/SRR16328990.fastq"},
+  {"run_accession": "SRR16329002", "platform": "nanopore", "fastq": "sub/SRR16329002.fastq"},
+  {"run_accession": "SRR16329017", "platform": "nanopore", "fastq": "sub/SRR16329017.fastq"},
+  {"run_accession": "SRR16329006", "platform": "nanopore", "fastq": "sub/SRR16329006.fastq"}
+]

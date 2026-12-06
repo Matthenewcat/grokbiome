@@ -1,0 +1,77 @@
+team	pmid	doi	year	title	species_named
+LAWLEY	23133377	10.1371/journal.ppat.1002995	2012	Targeted restoration of the intestinal microbiota with a simple, defined bacteriotherapy resolves relapsing Clostridium difficile disease in mice.	
+LAWLEY	23772065	10.1128/jb.00473-13	2013	The agr locus regulates virulence and colonization genes in Clostridium difficile 027.	
+LAWLEY	24581695	10.1016/j.mib.2013.12.002	2014	Emerging insights on intestinal dysbiosis during bacterial infections.	
+LAWLEY	25263220	10.1016/j.chom.2014.08.017	2014	Epithelial IL-22RA1-mediated fucosylation promotes intestinal colonization resistance to an opportunistic pathogen.	
+LAWLEY	24568651	10.1186/1471-2164-15-160	2014	Functional genomics reveals that Clostridium difficile Spo0A coordinates sporulation, virulence and metabolism.	
+LAWLEY	25411691	10.2807/1560-7917.es2014.19.45.20954	2014	Whole genome sequencing reveals potential spread of Clostridium difficile between humans and farm animals in the Netherlands, 2002 to 2011.	
+LAWLEY	26019165	10.1093/gbe/evv094	2015	As Clear as Mud? Determining the Diversity and Prevalence of Prophages in the Draft Genomes of Estuarine Isolates of Clostridium difficile.	
+LAWLEY	25981746	10.1186/s12864-015-1613-2	2015	Clostridium sordellii genome analysis reveals plasmid localized toxin genes encoded within pathogenicity loci.	
+LAWLEY	25673660	10.1093/femsle/fnu050	2015	Complete genome sequence of BS49 and draft genome sequence of BS34A, Bacillus subtilis strains carrying Tn916.	
+LAWLEY	25862092	10.1016/j.immuni.2015.03.004	2015	Distinct Commensals Induce Interleukin-1β via NLRP3 Inflammasome in Inflammatory Monocytes to Promote Intestinal Inflammation in Response to Injury.	
+LAWLEY	27144353	10.1038/nature17645	2016	Culturing of 'unculturable' human microbiota reveals novel taxa and extensive sporulation.	
+LAWLEY	27842515	10.1186/s12866-016-0891-4	2016	Evaluation of PacBio sequencing for full-length bacterial 16S rRNA gene classification.	
+LAWLEY	26578596	10.1093/nar/gkv1216	2016	HPMCD: the database of human microbial communities from metagenomic datasets and microbial reference genomes.	
+LAWLEY	26982365	10.1016/j.immuni.2016.02.019	2016	Lymphoid-Tissue-Resident Commensal Bacteria Promote Members of the IL-10 Cytokine Family to Establish Mutualism.	
+LAWLEY	28348841	10.1099/mgen.0.000043	2016	Polysaccharide utilization loci and nutritional specialization in a dominant group of butyrate-producing human colonic Firmicutes .	
+LAWLEY	29118316	10.1038/s41467-017-01449-9	2017	Distinct Campylobacter fetus lineages adapted as livestock pathogens and human pathobionts in the intestinal microbiota.	
+LAWLEY	28603278	10.1038/nrmicro.2017.50	2017	Transmission of the gut microbiota: spreading of health.	
+LAWLEY	29112885	10.1016/j.mib.2017.10.001	2018	Commensal Koch's postulates: establishing causation in human microbiota research.	
+LAWLEY	29674608	10.1038/s41467-018-03968-5	2018	Culturing of female bladder bacteria reveals an interconnected urogenital microbiota.	
+LAWLEY	29237792	10.1128/jcm.01384-17	2018	Zoonotic Transfer of Clostridium difficile Harboring Antimicrobial Resistance between Farm Animals and Humans.	
+LAWLEY	30718869	10.1038/s41587-018-0009-7	2019	A human gut bacterial genome and culture collection for improved metagenomic analyses.	
+LAWLEY	30745586	10.1038/s41586-019-0965-1	2019	A new genomic blueprint of the human gut microbiota.	
+LAWLEY	31406348	10.1038/s41588-019-0478-8	2019	Adaptation of host transmission cycle during Clostridium difficile speciation.	
+LAWLEY		10.1101/695676	2019	CarboLogR: a Shiny/R application for statistical analysis of bacterial utilisation of carbon sources	
+LAWLEY	31534227	10.1038/s41586-019-1560-1	2019	Stunted microbiota and opportunistic pathogen colonization in caesarean-section birth.	
+LAWLEY	30298433	10.1007/s00281-018-0716-7	2019	The microgenderome revealed: sex differences in bidirectional interactions between the microbiota, hormones, immunity and disease susceptibility.	
+LAWLEY		10.1101/2020.04.14.041921	2020	Comprehensive genome analyses of Sellimonas intestinalis , a potential biomarker of homeostasis gut recovery	
+LAWLEY	32066951	10.1038/s41590-020-0602-z	2020	Distinct microbial and immune niches of the human colon.	
+LAWLEY		10.1101/2020.09.09.289504	2020	Host adaptation in gut Firmicutes is associated with sporulation loss and altered colonisation patterns	
+LAWLEY	31525517	10.1016/j.cmi.2019.09.004	2020	The recent emergence of a highly related virulent Clostridium difficile clade with unique characteristics.	
+LAWLEY	36732617	10.1038/s43705-021-00017-z	2021	Automated analysis of genomic sequences facilitates high-throughput and comprehensive description of bacteria.	Aedoeadaptatus acetigenes; Agathobaculum ammoniilyticum; Alitiscatomonas aceti; Anaerostipes amylophilus; Anthropogastromicrobium aceti; Bacteroides cellulolyticus; Barnesiella propionica; Blautia ammoniilytica; Blautia acetigignens; Bovifimicola ammoniilytica; Brotolimicola acetigignens; Brotomerdimonas butyrica; Brotonthovivens ammoniilytica; Clostridium ammoniilyticum; Coprococcus ammoniilyticus; Coprococcus aceti; Dorea acetigenes; Dorea ammoniilytica; Dorea amylophila; Faecalicatena acetigenes; Gallintestinimicrobium propionicum; Hominimerdicola aceti; Hoministercoradaptatus ammoniilyticus; Huintestinicola butyrica; Laedolimicola ammoniilytica; Megasphaera butyrica; Muricoprocola aceti; Muriventricola aceti; Oscillibacter acetigenes; Phocaeicola fibrisolvens; Porcipelethomonas ammoniilytica; Roseburia amylophila; Suilimivivens aceti; Suonthocola fibrivorans
+LAWLEY	34609899	10.1128/mbio.02410-21	2021	Citrobacter amalonaticus Inhibits the Growth of Citrobacter rodentium in the Gut Lumen.	
+LAWLEY		10.1101/2021.02.11.430759	2021	Functional and taxonomic comparison of mouse and human gut microbiotas using extensive culturing and metagenomics	
+LAWLEY	34348764	10.1186/s13059-021-02428-6	2021	Host adaptation in gut Firmicutes is associated with sporulation loss and altered transmission cycle.	
+LAWLEY	32762040	10.1111/all.14548	2021	Impact of diet and the bacterial microbiome on the mucous barrier and immune disorders.	
+LAWLEY	34239510	10.3389/fmicb.2021.685935	2021	Key Technologies for Progressing Discovery of Microbiome-Based Medicines.	
+LAWLEY		10.1101/2021.02.09.430393	2021	Novel gut pathobionts confound results in a widely used mouse model of human inflammatory disease	
+LAWLEY	35394069	10.1002/path.5907	2022	'Know thyself' - host factors influencing cancer response to immune checkpoint inhibitors.	
+LAWLEY		10.1101/2022.09.08.507073	2022	Genomic and ecologic characteristics of the airway microbial-mucosal complex	
+LAWLEY	35365791	10.1038/s41564-022-01094-z	2022	Identification of gut microbial species linked with disease variability in a widely used mouse model of colitis.	
+LAWLEY		10.1101/2022.01.18.476738	2022	In vitro demonstration of broad host range mobile genetic elements transferring antibiotic resistance from the human microbiome	
+LAWLEY	35785616	10.1016/j.mib.2022.102173	2022	Mother-infant transmission of human microbiota.	
+LAWLEY	35611465	10.1111/apt.17049	2022	Review article: the future of microbiome-based therapeutics.	
+LAWLEY	35301310	10.1038/s41467-022-29096-9	2022	Strain-level characterization of broad host range mobile genetic elements transferring antibiotic resistance from the human microbiome.	
+LAWLEY	34971560	10.1016/j.chom.2021.12.003	2022	The Mouse Gastrointestinal Bacteria Catalogue enables translation between the mouse and human gut microbiotas via functional mapping.	
+LAWLEY	34100344	10.1017/s0954422421000160	2022	The gut microbiota as a therapeutic target for obesity: a scoping review.	
+LAWLEY	34810234	10.1136/gutjnl-2021-325177	2022	Two microbiota subtypes identified in irritable bowel syndrome with distinct responses to the low FODMAP diet.	
+LAWLEY	37467722	10.1016/j.xcrm.2023.101124	2023	Bacterial clade-specific analysis identifies distinct epithelial responses in inflammatory bowel disease.	
+LAWLEY		10.1101/2023.02.17.528570	2023	Disease-specific loss of microbial cross-feeding interactions in the human gut	
+LAWLEY	37863966	10.1038/s41467-023-42112-w	2023	Disease-specific loss of microbial cross-feeding interactions in the human gut.	
+LAWLEY		10.1101/2023.10.16.562613	2023	Fecal microbial transfer and complex carbohydrates mediate protection against COPD	
+LAWLEY		10.1101/2023.08.17.553642	2023	Temperate gut phages are prevalent, diverse, and predominantly inactive	
+LAWLEY		10.1101/2024.08.15.608110	2024	A widespread hydrogenase drives fermentative growth of gut bacteria in healthy people	
+LAWLEY	38191714	10.1038/d41586-024-00017-8	2024	Boosting microbiome science worldwide could save millions of children's lives.	
+LAWLEY	38331563	10.1136/gutjnl-2023-330521	2024	Faecal microbial transfer and complex carbohydrates mediate protection against COPD.	
+LAWLEY	38347162	10.1038/s42003-024-05840-3	2024	Genomic attributes of airway commensal bacteria and mucosa.	
+LAWLEY	39242817	10.1038/s41564-024-01804-9	2024	Primary succession of Bifidobacteria drives pathogen resistance in neonatal microbiota assembly.	
+LAWLEY	39487814	10.1111/1751-7915.70041	2024	Unlocking the potential for microbiome-based therapeutics to address the sustainable development goal of good health and wellbeing.	
+LAWLEY	41131367	10.1038/s41564-025-02154-w	2025	A widespread hydrogenase supports fermentative growth of gut bacteria in healthy people.	
+LAWLEY		10.21203/rs.3.rs-7197766/v1	2025	Copper is an intestinal habitat filter affecting the gut microbiota interactions with Salmonella Typhimurium	
+LAWLEY	40022210	10.1186/s40168-025-02050-9	2025	Enterocloster clostridioformis protects against Salmonella pathogenesis and modulates epithelial and mucosal immune function.	
+LAWLEY	39978410	10.1053/j.gastro.2025.01.224	2025	Exercise, the Gut Microbiome and Gastrointestinal Diseases: Therapeutic Impact and Molecular Mechanisms.	
+LAWLEY	40900671	10.1093/ibd/izaf177	2025	Functional Profiling Demonstrates That a Sulfide-Reducing Diet Achieves Microenvironmental Targets in Ulcerative Colitis.	
+LAWLEY		10.1101/2025.05.09.653168	2025	Host microbiome determines host specificity of the human whipworm, Trichuris trichiura	
+LAWLEY		10.1101/2025.01.21.633585	2025	Human milk oligosaccharide metabolism by Clostridium species suppresses inflammation and pathogen growth	
+LAWLEY	41094135	10.1038/s41586-025-09614-7	2025	Isolation, engineering and ecology of temperate phages from the human gut.	
+LAWLEY	41283989	10.1007/s00281-025-01059-4	2025	The microbiome's hidden influence: preclinical insights into inflammatory responses in necrotizing enterocolitis.	
+LAWLEY	41649278	10.1128/msystems.01173-25	2026	Assessment of genome evolution in Bifidobacterium adolescentis indicates genetic adaptation to the human gut.	
+LAWLEY	41840217	10.1038/s41564-026-02297-4	2026	Clostridia from preterm infants metabolize human milk oligosaccharides to suppress pathobionts and modulate intestinal function in organoids.	
+LAWLEY	41904571	10.1186/s40168-025-02322-4	2026	Copper is an intestinal habitat filter affecting the gut microbiota interactions with Salmonella Typhimurium.	
+LAWLEY		10.64898/2026.06.24.733704	2026	Dominance of metabolically flexible fermenters drives intestinal gas production in Crohn’s disease	
+LAWLEY	41713418	10.1016/j.cell.2026.01.007	2026	Genomic atlas of Bifidobacterium infantis and B. longum informs infant probiotic design.	
+LAWLEY	42791567	10.1002/cpt.70491	2026	Model-Informed Dose Optimization of Anakinra in Preterm Neonates Implications for Safe and Effective Dosing.	
+LAWLEY	41974697	10.1038/s41467-026-69754-w	2026	Multiomics characterization of acute child illness and mortality in Africa and South Asia.	
+LAWLEY	41922622	10.1038/s41598-026-46184-8	2026	Patient-derived intestinal organoids as a model for site-specific mucosal bacterial interactions in paediatric inflammatory bowel disease.	
+LAWLEY		10.64898/2026.06.25.734096	2026	Predictable induction responses of gut prophages	

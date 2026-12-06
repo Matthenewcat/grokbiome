@@ -1,0 +1,52 @@
+{
+  "status": "ok",
+  "run_accession": "SRR16328990",
+  "mode": "shotgun",
+  "platform": "nanopore",
+  "identity_threshold": 0.95,
+  "min_aligned_bp": 200,
+  "reads_processed": 777889,
+  "fraction_abundance_culturomics_species": 0.00023910866460381878,
+  "fraction_resolved_species": 0.00023782313414895956,
+  "fraction_resolved_genus": 0.00023782313414895956,
+  "fraction_resolved_bases": null,
+  "top_culturomics_species_resolved": [
+    [
+      "Parabacteroides merdae",
+      20
+    ],
+    [
+      "Blautia phocaeensis",
+      20
+    ],
+    [
+      "Prevotella merdae",
+      19
+    ],
+    [
+      "Coprococcus phoceensis",
+      14
+    ],
+    [
+      "Leyella lascolaii",
+      12
+    ],
+    [
+      "Blautia massiliensis (ex Liu et al. 2021)",
+      10
+    ],
+    [
+      "Bacteroides togonis",
+      10
+    ],
+    [
+      "Parabacteroides massiliensis",
+      8
+    ]
+  ],
+  "runtime_seconds": 269.9,
+  "max_rss_kb": 11074420,
+  "baseline": "17 RefSeq assemblies for the species in benchmarks baseline SOURCES.tsv; not full GTDB",
+  "culturomics_assemblies_fasta": "benchmarks/cache/work/culturomics_genomes.fna",
+  "bases_resolved_note": "Base-weighted fraction was not computed; reads were counted equally."
+}

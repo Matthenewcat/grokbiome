@@ -1,0 +1,12 @@
+[
+  {"run_accession": "DRR396878", "platform": "illumina", "chemistry": "illumina", "fastq": "sub/DRR396878.fastq"},
+  {"run_accession": "DRR396885", "platform": "illumina", "chemistry": "illumina", "fastq": "sub/DRR396885.fastq"},
+  {"run_accession": "DRR396910", "platform": "illumina", "chemistry": "illumina", "fastq": "sub/DRR396910.fastq"},
+  {"run_accession": "DRR396912", "platform": "illumina", "chemistry": "illumina", "fastq": "sub/DRR396912.fastq"},
+  {"run_accession": "DRR396915", "platform": "illumina", "chemistry": "illumina", "fastq": "sub/DRR396915.fastq"},
+  {"run_accession": "ERR6688887", "platform": "nanopore", "chemistry": "illumina", "fastq": "sub/ERR6688887.fastq"},
+  {"run_accession": "ERR6688893", "platform": "nanopore", "chemistry": "illumina", "fastq": "sub/ERR6688893.fastq"},
+  {"run_accession": "ERR6688896", "platform": "nanopore", "chemistry": "illumina", "fastq": "sub/ERR6688896.fastq"},
+  {"run_accession": "ERR6688898", "platform": "nanopore", "chemistry": "illumina", "fastq": "sub/ERR6688898.fastq"},
+  {"run_accession": "ERR6688900", "platform": "nanopore", "chemistry": "illumina", "fastq": "sub/ERR6688900.fastq"}
+]

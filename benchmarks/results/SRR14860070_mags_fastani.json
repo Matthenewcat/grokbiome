@@ -1,0 +1,87 @@
+{
+  "assembler": "MEGAHIT 1.2.9",
+  "binner": "MetaBAT 2.15",
+  "ani": "fastANI",
+  "sample": "SRR14860070",
+  "n_contigs": 15848,
+  "assembly_bp": 19469828,
+  "n50": 1962,
+  "n_bins": 7,
+  "checkm": null,
+  "fraction_resolved": 0.0,
+  "bins": [
+    {
+      "mag_id": "bin.1",
+      "best_ani_percent": 87.7144,
+      "best_aligned_fraction": 0.8484848484848485,
+      "best_species": "Streptococcus salivarius",
+      "best_source": "baseline",
+      "best_accession": "GCF_000253315.1",
+      "fragments_mapped": 28,
+      "fragments_total": 33,
+      "species_call": null,
+      "status": "still_unknown"
+    },
+    {
+      "mag_id": "bin.2",
+      "best_ani_percent": 84.5058,
+      "best_aligned_fraction": 0.6217391304347826,
+      "best_species": "Bifidobacterium adolescentis",
+      "best_source": "baseline",
+      "best_accession": "GCF_000010425.1",
+      "fragments_mapped": 429,
+      "fragments_total": 690,
+      "species_call": null,
+      "status": "still_unknown"
+    },
+    {
+      "mag_id": "bin.3",
+      "best_ani_percent": 83.5901,
+      "best_aligned_fraction": 0.4423076923076923,
+      "best_species": "Bifidobacterium longum",
+      "best_source": "baseline",
+      "best_accession": "GCF_017132755.1",
+      "fragments_mapped": 345,
+      "fragments_total": 780,
+      "species_call": null,
+      "status": "still_unknown"
+    },
+    {
+      "mag_id": "bin.4",
+      "best_ani_percent": 91.2381,
+      "best_aligned_fraction": 0.9523809523809523,
+      "best_species": "Collinsella aerofaciens",
+      "best_source": "baseline",
+      "best_accession": "GCF_010509075.1",
+      "fragments_mapped": 60,
+      "fragments_total": 63,
+      "species_call": null,
+      "status": "still_unknown"
+    },
+    {
+      "mag_id": "bin.5",
+      "best_ani_percent": 88.6736,
+      "best_aligned_fraction": 0.918918918918919,
+      "best_species": "Streptococcus salivarius",
+      "best_source": "baseline",
+      "best_accession": "GCF_000253315.1",
+      "fragments_mapped": 68,
+      "fragments_total": 74,
+      "species_call": null,
+      "status": "still_unknown"
+    },
+    {
+      "mag_id": "bin.7",
+      "best_ani_percent": 96.0991,
+      "best_aligned_fraction": 0.8282828282828283,
+      "best_species": "Bifidobacterium longum",
+      "best_source": "baseline",
+      "best_accession": "GCF_017132755.1",
+      "fragments_mapped": 82,
+      "fragments_total": 99,
+      "species_call": "Bifidobacterium longum",
+      "status": "already_known"
+    }
+  ],
+  "note": "No CheckM quality. Bins compared with fastANI to 17 RefSeq baseline genomes and 380 culturomics assemblies. Species call requires ANI>=95 and mapped/total fragments>=0.5."
+}

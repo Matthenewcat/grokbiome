@@ -1,0 +1,16 @@
+run	platform	mode	resolved_by_culturomics_pct	named_by_culturomics_genus_pct	library_species_on_full_silva_pct
+DRR396878	illumina	strict	0.0610	0.0000	0.1590
+DRR396885	illumina	strict	0.1450	0.0000	0.3530
+DRR396910	illumina	strict	1.2640	0.0030	2.8740
+DRR396912	illumina	strict	0.0130	0.0000	0.0270
+DRR396915	illumina	strict	0.4410	0.0000	0.6920
+ERR6688887	nanopore	strict-9865	0.0000	0.0000	0.0000
+ERR6688887	nanopore	r9-tolerant	0.0304	0.0000	0.0607
+ERR6688893	nanopore	strict-9865	0.0000	0.0000	0.0000
+ERR6688893	nanopore	r9-tolerant	0.0190	0.0000	0.0341
+ERR6688896	nanopore	strict-9865	0.0000	0.0000	0.0000
+ERR6688896	nanopore	r9-tolerant	0.0370	0.0000	0.0519
+ERR6688898	nanopore	strict-9865	0.0000	0.0000	0.0000
+ERR6688898	nanopore	r9-tolerant	0.0295	0.0000	0.0673
+ERR6688900	nanopore	strict-9865	0.0000	0.0000	0.0000
+ERR6688900	nanopore	r9-tolerant	0.0330	0.0000	0.0566

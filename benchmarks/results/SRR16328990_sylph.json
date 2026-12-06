@@ -1,0 +1,23 @@
+{
+  "status": "ok",
+  "run_accession": "SRR16328990",
+  "platform": "nanopore",
+  "before_minimap2_17refseq": {
+    "fraction_abundance_culturomics_species": 0.00023910866460381878,
+    "fraction_resolved_species": 0.00023782313414895956,
+    "reads_processed": 777889
+  },
+  "after_sylph_uhgg_v2": {
+    "uhgg_genomes_detected": 162,
+    "culturomics_sequence_abundance": 0.001557,
+    "resolved_sequence_abundance": 0.0,
+    "resolved_species": [],
+    "novel_cult_genomes_in_library": 168,
+    "cult_genomes_with_uhgg_95": 216
+  },
+  "runtime_seconds": 13.6,
+  "max_rss_kb": 1052168,
+  "baseline": "UHGG v2.0.2 species representatives (4744) plus 380 culturomics assemblies",
+  "abundance": "sylph profile --estimate-unknown sequence abundance",
+  "resolved_definition": "sylph detection of a culturomics genome whose best UHGG representative is below 95% ANI or 50% aligned fraction"
+}

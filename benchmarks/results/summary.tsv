@@ -1,0 +1,21 @@
+run_accession	mode	platform	bioproject	reads_processed	pct_abundance_culturomics	pct_resolved_species	pct_resolved_genus	top_culturomics_species	runtime_seconds	max_rss_kb	median_read_length	identity_threshold
+DRR396878	16s	illumina	PRJDB14078	100000	0.185	0.019	0.018	Lachnoclostridium edouardi (16); Parabacteroides timonensis (2); Amedibacterium intestinale (1)	52.8	3916416	301	0.9865
+DRR396885	16s	illumina	PRJDB14078	100000	0.428	0.07	0.07	Alistipes senegalensis (39); Lachnoclostridium edouardi (7); Alistipes timonensis (6); Oscillibacter massiliensis (4); Angelakisella massiliensis (3)	47.4	3897232	301	0.9865
+DRR396910	16s	illumina	PRJDB14078	100000	3.297	0.368	0.362	Dialister massiliensis (222); Alistipes massiliensis (61); Dakarella massiliensis (20); Thermophilibacter provencensis (19); Collinsella bouchesdurhonensis (13)	51.5	3906372	301	0.9865
+DRR396912	16s	illumina	PRJDB14078	100000	0.047	0.01	0.01	Lachnoclostridium edouardi (9); Leyella lascolaii (1)	51.0	3894388	301	0.9865
+DRR396915	16s	illumina	PRJDB14078	100000	0.997	0.245	0.245	Megasphaera massiliensis (157); Megamonas funiformis (25); Alistipes massiliensis (13); Alistipes senegalensis (12); Sutterella massiliensis (9)	48.6	3886192	301	0.9865
+ERR6688887	16s	nanopore	PRJEB47459	23055	0.0	0.0	0.0		412.0	4309404	1426	0.9865
+ERR6688893	16s	nanopore	PRJEB47459	26372	0.0	0.0	0.0		292.9	4254796	1440	0.9865
+ERR6688896	16s	nanopore	PRJEB47459	13496	0.0	0.0	0.0		238.6	4232604	1425	0.9865
+ERR6688898	16s	nanopore	PRJEB47459	23768	0.0	0.0	0.0		437.3	4296176	1425	0.9865
+ERR6688900	16s	nanopore	PRJEB47459	21212	0.0	0.0	0.0		367.8	4297676	1426	0.9865
+SRR14860069	shotgun	illumina	PRJNA739008	1930218	0.8852	0.7506	0.7506	Senegalimassilia anaerobia (3412); Lachnoclostridium edouardi (2027); Coprococcus phoceensis (2005); Lachnoclostridium urinimassiliense (702); Blautia phocaeensis (623)	58.9	11859640		0.95
+SRR14860070	shotgun	illumina	PRJNA739008	1624946	3.6902	3.4194	3.4194	Corynebacterium senegalense (35781); Senegalimassilia anaerobia (2188); Parolsenella massiliensis (1916); Streptococcus bouchesdurhonensis (1414); Megasphaera massiliensis (723)	50.5	11798080		0.95
+SRR14860071	shotgun	illumina	PRJNA739008	2393010	0.7165	0.5408	0.5408	Collinsella vaginalis (1181); Coprococcus phoceensis (1170); Lachnoclostridium edouardi (1066); Blautia phocaeensis (645); Lachnoclostridium urinimassiliense (530)	62.9	11639416		0.95
+SRR14860074	shotgun	illumina	PRJNA739008	2046702	2.8812	2.3913	2.3913	Streptococcus bouchesdurhonensis (14491); Blautia massiliensis (ex Liu et al. 2021) (7248); Streptococcus timonensis (3020); Coprococcus phoceensis (1329); Lachnoclostridium urinimassiliense (1320)	76.9	11665444		0.95
+SRR14860174	shotgun	illumina	PRJNA739008	2581770	3.8542	3.3563	3.3561	Prevotella merdae (32119); Leyella lascolaii (8823); Prevotellamassilia timonensis (8579); Blautia massiliensis (ex Liu et al. 2021) (2926); Prevotella marseillensis (2792)	54.5	11687532		0.95
+SRR16328990	shotgun	nanopore	PRJNA763692	777889	0.0239	0.0238	0.0238	Parabacteroides merdae (20); Blautia phocaeensis (20); Prevotella merdae (19); Coprococcus phoceensis (14); Leyella lascolaii (12)	269.9	11074420		0.95
+SRR16329001	shotgun	nanopore	PRJNA763692	558490	0.039	0.0385	0.0385	Coprococcus phoceensis (56); Blautia massiliensis (ex Liu et al. 2021) (33); Romboutsia timonensis (31); Blautia phocaeensis (28); Bacteroides cutis (12)	350.8	12131184		0.95
+SRR16329002	shotgun	nanopore	PRJNA763692	458302	0.0487	0.0465	0.0465	Coprococcus phoceensis (34); Blautia phocaeensis (16); Lachnoclostridium urinimassiliense (16); Alistipes communis (15); Parabacteroides massiliensis (13)	381.7	11195340		0.95
+SRR16329006	shotgun	nanopore	PRJNA763692	648710	0.037	0.037	0.0368	Parabacteroides merdae (34); Pseudoruminococcus massiliensis (27); Coprococcus phoceensis (25); Bacteroides cutis (21); Blautia phocaeensis (19)	321.2	12250100		0.95
+SRR16329017	shotgun	nanopore	PRJNA763692	818820	0.0355	0.0352	0.0352	Parabacteroides merdae (53); Bacteroides cutis (45); Bacteroides timonensis (17); Blautia phocaeensis (16); Lachnoclostridium urinimassiliense (14)	324.8	11852976		0.95

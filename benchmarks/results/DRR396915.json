@@ -1,0 +1,53 @@
+{
+  "status": "ok",
+  "run_accession": "DRR396915",
+  "mode": "16s",
+  "platform": "illumina",
+  "chemistry_threshold": "illumina",
+  "species_identity_threshold": 0.9865,
+  "genus_identity_threshold": 0.945,
+  "min_aligned_bp": 200,
+  "reads_processed": 100000,
+  "median_read_length": 301,
+  "region_label_from_median_length": "likely-V4",
+  "fraction_abundance_culturomics_species": 0.00997,
+  "fraction_resolved_species": 0.00245,
+  "fraction_resolved_genus": 0.00245,
+  "top_culturomics_species_resolved": [
+    [
+      "Megasphaera massiliensis",
+      157
+    ],
+    [
+      "Megamonas funiformis",
+      25
+    ],
+    [
+      "Alistipes massiliensis",
+      13
+    ],
+    [
+      "Alistipes senegalensis",
+      12
+    ],
+    [
+      "Sutterella massiliensis",
+      9
+    ],
+    [
+      "Oscillibacter massiliensis",
+      8
+    ],
+    [
+      "Merdimmobilis hominis",
+      5
+    ],
+    [
+      "Lachnoclostridium edouardi",
+      4
+    ]
+  ],
+  "runtime_seconds": 48.6,
+  "max_rss_kb": 3886192,
+  "baseline": "SILVA 138.2 SSURef NR99 plus bundled culturomics type-strain 16S"
+}

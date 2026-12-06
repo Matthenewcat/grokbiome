@@ -1,0 +1,66 @@
+team	pmid	doi	year	title	species_named
+BGI				Integrated genomic and metabolomic analysis reveals the anti-inflammatory potential of Bifidobacterium animalis subsp. lactis BGI-N3 in DSS-induced colitis	
+BGI	30718868	10.1038/s41587-018-0008-8	2019	1,520 reference genomes from cultivated human gut bacteria enable functional microbiome analyses.	
+BGI	30871249	10.3390/microorganisms7030078	2019	Characterization a Novel Butyric Acid-Producing Bacterium Collinsella aerofaciens Subsp. Shenzhenensis Subsp. Nov.	
+BGI	30677249	10.1111/1751-2980.12705	2019	Consensus on standard biobanking of gut microbiota.	
+BGI		10.1101/2020.09.16.299339	2020	An expanded gene catalog of the mouse gut metagenome	
+BGI		10.1101/2020.09.01.276766	2020	Butyribacter intestini gen. nov., sp. nov., a butyric acid-producing bacterium of the family Lachnospiraceae isolated from the human faeces, and reclassification of Acetivibrio ethanolgignens as Acetanaerobacter ethanolgignens gen. nov., comb. nov	Butyribacter intestini
+BGI		10.1101/2020.12.09.414284	2020	Characterization and description of Faecalibacterium butyricigenerans sp. nov. and F. longum sp. nov., isolated from human faeces	Faecalibacterium butyricigenerans; Faecalibacterium longum
+BGI		10.1101/2020.06.30.181438	2020	Mendelian randomization analyses support causal relationships between blood metabolites and the gut microbiome	
+BGI		10.1101/2020.11.14.383166	2020	Taxonomic description and genome sequence of Christensenella intestinihominis sp. nov., a novel cholesterol-lowering bacterium isolated from human gut	Christensenella intestinihominis
+BGI		10.21203/rs.3.rs-988012/v1	2021	A Bacterial Genome And Culture Collection of Gut Microbial in Weanling Piglet	
+BGI		10.1101/2021.08.18.456900	2021	A bacterial genome and culture collection of gut microbial in weanling piglet	
+BGI	33627510	10.1128/msphere.01119-20	2021	An Expanded Gene Catalog of Mouse Gut Metagenomes.	
+BGI	33892267	10.1016/j.syapm.2021.126201	2021	Butyribacter intestini gen. nov., sp. nov., a butyric acid-producing bacterium of the family Lachnospiraceae isolated from human faeces, and reclassification of Acetivibrio ethanolgignens as Acetanaerobacter ethanolgignens gen. nov., comb. nov.	Butyribacter intestini
+BGI	34059761	10.1038/s41598-021-90786-3	2021	Characterization and description of Faecalibacterium butyricigenerans sp. nov. and F. longum sp. nov., isolated from human faeces.	Faecalibacterium butyricigenerans; Faecalibacterium longum
+BGI	33692769	10.3389/fmicb.2021.632361	2021	Taxonomic Description and Genome Sequence of Christensenella intestinihominis sp. nov., a Novel Cholesterol-Lowering Bacterium Isolated From Human Gut.	Christensenella intestinihominis
+BGI	35171009	10.1128/spectrum.02417-21	2022	A Bacterial Genome and Culture Collection of Gut Microbial in Weanling Piglet.	
+BGI		10.21203/rs.3.rs-1625402/v1	2022	Comparative Genome Analysis of Lactobacillus acidophilus Isolates from Different Ecological Niches	
+BGI		10.1101/2022.03.25.485888	2022	Comparative Genome Analysis of Lactobacillus acidophilus Isolates from Different Ecological Niches	
+BGI	34980918	10.1038/s41588-021-00968-y	2022	Mendelian randomization analyses support causal relationships between blood metabolites and the gut microbiome.	
+BGI		10.1101/2022.12.21.22283705	2022	Orally administrated Lactobacillus gasseri TM13 and Lactobacillus crispatus LG55 Can Restore the Vaginal Health of Patients Recovering from Bacterial Vaginosis	
+BGI	37400465	10.1038/s41522-023-00414-3	2023	A catalog of bacterial reference genomes from cultivated human oral bacteria.	
+BGI	37378328	10.1016/j.isci.2023.106960	2023	A consortium of three-bacteria isolated from human feces inhibits formation of atherosclerotic deposits and lowers lipid levels in a mouse model.	
+BGI	38040628	10.1093/jambio/lxad287	2023	Comparative genomic analysis reveals niche adaption of Lactobacillus acidophilus.	
+BGI		10.1101/2023.11.29.23299184	2023	Consistent signatures in the human gut microbiome of old- and young-onset colorectal cancer	
+BGI	37267060	10.1289/ehp11874	2023	Evaluation of the Impact of BaP Exposure on the Gut Microbiota and Allergic Responses in an OVA-Sensitized Mouse Model.	
+BGI	37321015	10.1016/j.enzmictec.2023.110276	2023	Probiotic characteristics of Lactobacillus gasseri TF08-1: A cholesterol-lowering bacterium, isolated from human gut.	
+BGI	36966151	10.1038/s41467-023-37396-x	2023	The genomic landscape of reference genomes of cultivated human gut bacteria.	
+BGI	38221534	10.1038/s41598-024-51725-0	2024	Comparison of the DNBSEQ platform and Illumina HiSeq 2000 for bacterial genome assembly.	
+BGI	38649355	10.1038/s41467-024-47523-x	2024	Consistent signatures in the human gut microbiome of old- and young-onset colorectal cancer.	
+BGI	38765070	10.1016/j.heliyon.2024.e30495	2024	From whole genomes to probiotic candidates: A study of potential lactobacilli strains selection for vaginitis treatment.	
+BGI	38463766	10.1016/j.heliyon.2024.e27270	2024	Genomic and functional diversity of cultivated Bifidobacterium from human gut microbiota.	
+BGI	38873165	10.3389/fmicb.2024.1379500	2024	Genomic and functional diversity of the human-derived isolates of Faecalibacterium .	
+BGI	38882499	10.1002/imt2.174	2024	Isolation of potentially novel species expands the genomic and functional diversity of Lachnospiraceae.	
+BGI	39702451	10.1038/s41522-024-00617-2	2024	Revealing an unprecedented diversity of episymbiotic Saccharibacteria in a high-quality genome collection.	
+BGI	38126115	10.1093/lambio/ovad143	2024	Safety assessment of potential probiotic Lactobacillus acidophilus AM13-1 with high cholesterol-lowering capability isolated from human gut.	
+BGI	40832781	10.1096/fj.202501250rr	2025	Ameliorating Effect of Bifidobacterium breve CM02-09T on High-Fat Diet-Induced Nonalcoholic Fatty Liver Disease in Mice.	
+BGI	39665565	10.1128/spectrum.01755-24	2025	Cultivated genome references for protein database construction and high-resolution taxonomic annotation in metaproteomics.	
+BGI	40329937	10.46471/gigabyte.154	2025	Efficiently constructing complete genomes with CycloneSEQ to fill gaps in bacterial draft assemblies.	
+BGI	41909909	10.1080/29933935.2025.2459599	2025	Faecalibacterium longum alleviates high-fat diet-induced obesity and protects the intestinal epithelial barrier in mice.	
+BGI	40948937	10.34133/research.0867	2025	Gut Commensal Antibiotic-Resistant Parabacteroides goldsteinii Ameliorates Mouse Colitis through Valine-Isobutyrate Metabolism.	
+BGI	40715125	10.1038/s41522-025-00773-z	2025	Integrating metagenomics and cultivation unveils oral phage diversity and potential impact on hosts.	
+BGI	41183487	10.1093/jambio/lxaf271	2025	Lactobacillus gasseri TF08-1 ameliorates high-fat diet induced nonalcoholic fatty liver disease and regulates gut microbiota in mice.	
+BGI	40539526	10.1021/acs.jafc.5c00637	2025	Multiomics Analysis of Bacteroides cellulosilyticus Anticolitis via Gut Microbiota Metabolite-Mediated PI3K-Akt Signaling Pathway.	
+BGI	40994980	10.3389/fmicb.2025.1664033	2025	Revealing the potent probiotic properties and alcohol degradation capabilities of Lactiplantibacillus plantarum BGI-J9 by combining complete genomic and phenotypic analysis.	
+BGI	39706182	10.1016/j.chom.2024.11.013	2025	Roseburia intestinalis-derived butyrate alleviates neuropathic pain.	
+BGI	40572043	10.1002/alz.70406	2025	Synbiotics of Lactobacillus suilingensis and inulin alleviates cognitive impairment via regulating gut microbiota indole-3-lactic acid metabolism in female AD mice.	
+BGI	40372371	10.1093/jambio/lxaf119	2025	Therapeutic effect of Faecalibacterium longum CM04-06 on DSS-induced ulcerative colitis in mice.	
+BGI	41751989	10.3390/ijms27041852	2026	A High-Thousand-Seed-Weight Mutant of Brassica napus .	
+BGI	42688151	10.3389/fimmu.2026.1923543	2026	Alleviation of allergic rhinitis symptoms in an animal model by Lactiplantibacillus plantarum BGI-N6.	
+BGI	41981095	10.1038/s42003-026-10031-3	2026	Amelioration of colitis through restored gut ecology using Christensenella intestinihominis AF73-05CM02 as a probiotic in mice.	
+BGI		10.64898/2026.03.25.714112	2026	Complete Genomes of Cultivated Gut Bacteria Reveal Mobile Genetic Element-Driven Functional Diversity with Therapeutic Implications	
+BGI		10.64898/2026.03.25.714329	2026	Complete genome-derived metabolic interactions reveal impact of gut ecology on human health	
+BGI	42658680	10.1016/j.celrep.2026.117913	2026	Complete genome-derived metabolic interactions reveal the impact of gut ecology on human health.	
+BGI		10.64898/2026.05.21.726744	2026	Comprehensive Complete-Genome Analysis of Lactobacillaceae and Bifidobacteriaceae Reveals Strain-Specific Metabolic Interactions in Chinese Gut Microbiota	
+BGI	41686173	10.1021/acs.jafc.5c14443	2026	Gut Commensal Phocaeicola vulgatus AF107-22 Alleviates Obesity-Induced Metabolic Syndrome via Promoting Gut Microbiota-Derived Spermidine Synthesis.	
+BGI	42654961	10.3390/microorganisms14081614	2026	Integrated Genomics and Phenotypic Analysis of Pediococcus pentosaceus BGI-N8 and Pediococcus acidilactici BGI-N9: Partial Evidence Suggesting In Vitro Probiotic Properties to Glycolipid Metabolism Regulation Potential.	
+BGI	43129168	10.3389/fmicb.2026.1933134	2026	Integrated genomic and metabolomic analysis reveals the anti-inflammatory potential of Bifidobacterium animalis subsp. lactis BGI-N3 in DSS-induced colitis.	
+BGI	40106191	10.1007/s12602-025-10515-4	2026	Lacticaseibacillus rhamnosus OF44 with Potent Antimicrobial Activity: Evidence from the Complete Genome and Phenotypic Analysis.	
+BGI			2026	Lacto-N-triose II alleviates metabolic dysfunction-associated Steatotic liver disease via microbiota-dependent citrulline biosynthesis	
+BGI	41703887	10.1016/j.foodres.2026.118448	2026	Lacto-N-triose II alleviates metabolic dysfunction-associated Steatotic liver disease via microbiota-dependent citrulline biosynthesis.	
+BGI	41838353	10.1007/s12602-026-10957-4	2026	Lactobacillus gasseri TF08-1 Alleviates DSS-Induced Acute Colitis by Protecting Intestinal Epithelial Barrier.	
+BGI	41721220	10.1186/s12866-026-04831-0	2026	Mechanisms of constipation alleviation by Lacticaseibacillus paracasei BGI-N2: insights from genes to phenotypes.	
+BGI	41482458	10.1136/gutjnl-2025-336966	2026	Streptococcus anginosus -derived methionine promotes gastric cancer progression.	
+BGI	42860521	10.1002/advs.78201	2026	Structural Variants in the Human Genome Associated With Gut Microbiome and Blood Metabolic Traits With Potential Causal Links.	
+BGI	41560354	10.1002/advs.202517596	2026	The Gut Commensal Butyricimonas Virosa Modulates Gut Microbiota-Dependent Thiamine Metabolism and Attenuates Mouse Steatotic Liver Disease.	

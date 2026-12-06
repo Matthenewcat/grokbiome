@@ -1,0 +1,14 @@
+team	team_label	n_all_dated	n_all_undated	first_all_id	first_all_species	first_all_date	first_all_accession	years_after_oceanobacillus_all	n_culturomics	n_ambiguous	n_not_culturomics	first_cult_id	first_cult_species	first_cult_date	first_cult_accession	years_after_oceanobacillus_cult	date_certain_cult	note
+IHUMI	IHUMI	406	166	IHUMI-0001	Afipia massiliensis	2002-05-03	AY029562	-9.58	376	166	30	IHUMI-C-0001	Oceanobacillus massiliensis	2011-12-02	HQ586877	0.00	yes	All-species order starts at Afipia massiliensis AY029562 (2002-05-03). Culturomics order starts at Oceanobacillus massiliensis HQ586877 (2011-12-02).
+CLAVEL	Clavel (Aachen)	96	28	CLAVEL-0001	Clostridium saccharogumia	2005-12-05	DQ100445	-5.99	75	11	12	CLAVEL-C-0001	Megasphaera butyrica	2018-03-25	MG811574	6.31	yes	
+WANG	Wang (Columbia)	0	0						0	0	0						no	
+SOMMER	Sommer (DTU)	0	0						0	0	0						no	
+HONDA	Honda (Keio/RIKEN)	0	0						0	0	0						no	
+FISCHBACH	Fischbach (Stanford)	0	0						0	0	0						no	
+SEOUL	Seoul (Huh/Park/Yeo)	1	0	SEOUL-0001	Selenobaculum gbiensis	2022-06-20	ON753764	10.55	0	1	0						no	
+BGI	BGI (Zou/Xiao/Kristiansen)	4	0	BGI-0001	Butyribacter intestini	2015-11-10	KT388745	3.94	0	4	0						no	
+LAWLEY	Lawley/Forster (Sanger)	12	22	LAWLEY-0001	Megasphaera butyrica	2018-03-25	MG811574	6.31	12	0	0	LAWLEY-C-0001	Megasphaera butyrica	2018-03-25	MG811574	6.31	yes	
+POYET	Poyet (BIO-ML)	0	0						0	0	0						no	
+LIU	Liu (hGMB)	94	67	LIU-0001	Parabacteroides acidifaciens	2018-08-06	MH697664	6.68	93	11	0	LIU-C-0001	Parabacteroides acidifaciens	2018-08-06	MH697664	6.68	yes	
+BAE	Bae (Kyung Hee)	7	0	BAE-0001	Blautia stercoris	2010-08-16	HM626177	-1.30	0	0	7						no	
+KRIBB	KRIBB/KCTC	8	0	KRIBB-0001	Agathobaculum butyriciproducens	2015-04-21	KP889099	3.38	0	0	8						no	

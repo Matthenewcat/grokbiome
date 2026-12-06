@@ -1,0 +1,11 @@
+run	platform	resolved_by_culturomics_pct	named_by_culturomics_pct	dropped_genomes_detected	mags_kept_or_replaced_detected
+SRR14860069	illumina	0.0000	0.3151	0	1
+SRR14860070	illumina	0.0000	0.0000	0	0
+SRR14860071	illumina	0.0000	0.0530	0	1
+SRR14860074	illumina	0.0000	0.8200	0	1
+SRR14860174	illumina	0.0000	0.4707	0	1
+SRR16329001	nanopore	0.0000	3.1290	0	4
+SRR16328990	nanopore	0.0000	3.9451	0	6
+SRR16329002	nanopore	0.0000	0.3226	0	3
+SRR16329017	nanopore	0.0000	2.1341	0	3
+SRR16329006	nanopore	0.0000	4.3634	0	12

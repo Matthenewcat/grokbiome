@@ -1,0 +1,140 @@
+{
+  "mode": "mags",
+  "thresholds": {
+    "min_ani": 0.95,
+    "min_aligned_fraction": 0.5
+  },
+  "method_note": "Species assignment requires ANI >= the threshold and aligned fraction >= the threshold (GTDB/MIMAG-style species boundary). The pure-Python path estimates both from k-mer Jaccard and query containment.",
+  "n_mags": 7,
+  "fraction_resolved": 0.0,
+  "fraction_resolved_abundance_weighted": null,
+  "by_mimag_quality": {
+    "high": {
+      "n_mags": 0,
+      "fraction_resolved": null,
+      "fraction_resolved_abundance_weighted": null
+    },
+    "medium": {
+      "n_mags": 0,
+      "fraction_resolved": null,
+      "fraction_resolved_abundance_weighted": null
+    },
+    "low": {
+      "n_mags": 0,
+      "fraction_resolved": null,
+      "fraction_resolved_abundance_weighted": null
+    },
+    "unknown": {
+      "n_mags": 7,
+      "fraction_resolved": 0.0,
+      "fraction_resolved_abundance_weighted": null
+    }
+  },
+  "mags": [
+    {
+      "mag_id": "bin.1",
+      "quality": "unknown",
+      "completeness": null,
+      "contamination": null,
+      "abundance": null,
+      "status": "still_unknown",
+      "best_hit": null,
+      "ani": null,
+      "aligned_fraction": null,
+      "method": null,
+      "source": null,
+      "accession": null,
+      "genome_id": null
+    },
+    {
+      "mag_id": "bin.2",
+      "quality": "unknown",
+      "completeness": null,
+      "contamination": null,
+      "abundance": null,
+      "status": "still_unknown",
+      "best_hit": null,
+      "ani": null,
+      "aligned_fraction": null,
+      "method": null,
+      "source": null,
+      "accession": null,
+      "genome_id": null
+    },
+    {
+      "mag_id": "bin.3",
+      "quality": "unknown",
+      "completeness": null,
+      "contamination": null,
+      "abundance": null,
+      "status": "still_unknown",
+      "best_hit": null,
+      "ani": null,
+      "aligned_fraction": null,
+      "method": null,
+      "source": null,
+      "accession": null,
+      "genome_id": null
+    },
+    {
+      "mag_id": "bin.4",
+      "quality": "unknown",
+      "completeness": null,
+      "contamination": null,
+      "abundance": null,
+      "status": "still_unknown",
+      "best_hit": null,
+      "ani": null,
+      "aligned_fraction": null,
+      "method": null,
+      "source": null,
+      "accession": null,
+      "genome_id": null
+    },
+    {
+      "mag_id": "bin.5",
+      "quality": "unknown",
+      "completeness": null,
+      "contamination": null,
+      "abundance": null,
+      "status": "still_unknown",
+      "best_hit": null,
+      "ani": null,
+      "aligned_fraction": null,
+      "method": null,
+      "source": null,
+      "accession": null,
+      "genome_id": null
+    },
+    {
+      "mag_id": "bin.6",
+      "quality": "unknown",
+      "completeness": null,
+      "contamination": null,
+      "abundance": null,
+      "status": "still_unknown",
+      "best_hit": null,
+      "ani": null,
+      "aligned_fraction": null,
+      "method": null,
+      "source": null,
+      "accession": null,
+      "genome_id": null
+    },
+    {
+      "mag_id": "bin.7",
+      "quality": "unknown",
+      "completeness": null,
+      "contamination": null,
+      "abundance": null,
+      "status": "still_unknown",
+      "best_hit": null,
+      "ani": null,
+      "aligned_fraction": null,
+      "method": null,
+      "source": null,
+      "accession": null,
+      "genome_id": null
+    }
+  ]
+}

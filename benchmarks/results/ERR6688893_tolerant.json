@@ -1,0 +1,98 @@
+{
+  "run_accession": "ERR6688893",
+  "reads_processed": 26372,
+  "silva_best_aln800": {
+    "n": 25950,
+    "median": 0.917,
+    "p10": 0.8684,
+    "p90": 0.9399,
+    "max": 0.9688,
+    "n_ge_0.9865": 0,
+    "n_ge_0.95": 451,
+    "n_ge_0.90": 18634,
+    "histogram": {
+      "0.80-0.85": 1288,
+      "0.85-0.90": 5942,
+      "0.90-0.92": 6955,
+      "0.92-0.94": 9129,
+      "0.94-0.95": 2099,
+      "0.95-0.96": 426,
+      "0.96-0.97": 25,
+      "0.97-0.98": 0,
+      "0.98-0.99": 0,
+      "0.99-1.01": 0,
+      ">=1.01": 86
+    }
+  },
+  "cult_best_aln800": {
+    "n": 25949,
+    "median": 0.9005,
+    "p10": 0.8482,
+    "p90": 0.924,
+    "max": 0.9543,
+    "n_ge_0.9865": 0,
+    "n_ge_0.95": 5,
+    "n_ge_0.90": 13188,
+    "histogram": {
+      "0.80-0.85": 2459,
+      "0.85-0.90": 10002,
+      "0.90-0.92": 9123,
+      "0.92-0.94": 3955,
+      "0.94-0.95": 105,
+      "0.95-0.96": 5,
+      "0.96-0.97": 0,
+      "0.97-0.98": 0,
+      "0.98-0.99": 0,
+      "0.99-1.01": 0,
+      ">=1.01": 300
+    }
+  },
+  "strand_of_best_silva_hit": {
+    "-": 13187,
+    "+": 13093
+  },
+  "cult_reads_with_aln800": 25949,
+  "cult_identity_beats_silva": 925,
+  "before_strict_9865": {
+    "fraction_abundance_culturomics_species": 0.0,
+    "fraction_resolved_species": 0.0,
+    "fraction_resolved_genus": 0.0
+  },
+  "after_relative_window": {
+    "species_floor": 0.9,
+    "genus_floor": 0.85,
+    "window": 0.01,
+    "min_aligned_bp": 800,
+    "fraction_abundance_culturomics_species": 0.0004550280600637039,
+    "fraction_resolved_species": 0.0,
+    "fraction_resolved_genus": 0.0,
+    "top_resolved": []
+  },
+  "after_best_hit": {
+    "species_floor": 0.9,
+    "min_aligned_bp": 800,
+    "fraction_abundance_culturomics_species": 0.0004929470650690126,
+    "fraction_resolved_species": 0.0,
+    "fraction_resolved_genus": 0.0,
+    "top_resolved": [],
+    "note": "Best named hit at or above the floor, including when another species is within 1 percentage point."
+  },
+  "after_em_soft": {
+    "fraction_abundance_culturomics_species": 0.0004588497296648971,
+    "fraction_resolved_species": 7.965967961181042e-05,
+    "top_resolved": [
+      [
+        "Alistipes obesi",
+        2.1007850707226643
+      ]
+    ]
+  },
+  "chemistry": {
+    "flow_cell_in_ena_xml": null,
+    "basecaller_in_ena_xml": null,
+    "run_date": "2019-11-29",
+    "instrument_title": "GridION",
+    "median_phred_first_2000_ERR6688887": 18.87,
+    "inference": "R9.4.1-era. R10.4.1 was not available in November 2019. Basecaller is not named in the ENA record."
+  }
+}

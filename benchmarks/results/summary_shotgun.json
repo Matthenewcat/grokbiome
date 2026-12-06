@@ -1,0 +1,54 @@
+[
+  {
+    "status": "ok",
+    "run_accession": "SRR16329017",
+    "mode": "shotgun",
+    "platform": "nanopore",
+    "identity_threshold": 0.95,
+    "min_aligned_bp": 200,
+    "reads_processed": 818820,
+    "fraction_abundance_culturomics_species": 0.00035538946288561586,
+    "fraction_resolved_species": 0.0003517256539898879,
+    "fraction_resolved_genus": 0.0003517256539898879,
+    "fraction_resolved_bases": null,
+    "top_culturomics_species_resolved": [
+      [
+        "Parabacteroides merdae",
+        53
+      ],
+      [
+        "Bacteroides cutis",
+        45
+      ],
+      [
+        "Bacteroides timonensis",
+        17
+      ],
+      [
+        "Blautia phocaeensis",
+        16
+      ],
+      [
+        "Lachnoclostridium urinimassiliense",
+        14
+      ],
+      [
+        "Bacteroides bouchesdurhonensis",
+        13
+      ],
+      [
+        "Neobittarella massiliensis (ex Bilen et al. 2018)",
+        12
+      ],
+      [
+        "Alistipes ihumii",
+        11
+      ]
+    ],
+    "runtime_seconds": 324.8,
+    "max_rss_kb": 11852976,
+    "baseline": "17 RefSeq assemblies for the species in benchmarks baseline SOURCES.tsv; not full GTDB",
+    "culturomics_assemblies_fasta": "benchmarks/cache/work/culturomics_genomes.fna",
+    "bases_resolved_note": "Base-weighted fraction was not computed; reads were counted equally."
+  }
+]

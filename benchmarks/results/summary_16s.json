@@ -1,0 +1,323 @@
+[
+  {
+    "status": "ok",
+    "run_accession": "DRR396878",
+    "mode": "16s",
+    "platform": "illumina",
+    "chemistry_threshold": "illumina",
+    "species_identity_threshold": 0.9865,
+    "genus_identity_threshold": 0.945,
+    "min_aligned_bp": 200,
+    "reads_processed": 100000,
+    "median_read_length": 301,
+    "region_label_from_median_length": "likely-V4",
+    "fraction_abundance_culturomics_species": 0.00185,
+    "fraction_resolved_species": 0.00019,
+    "fraction_resolved_genus": 0.00018,
+    "top_culturomics_species_resolved": [
+      [
+        "Lachnoclostridium edouardi",
+        16
+      ],
+      [
+        "Parabacteroides timonensis",
+        2
+      ],
+      [
+        "Amedibacterium intestinale",
+        1
+      ]
+    ],
+    "runtime_seconds": 52.8,
+    "max_rss_kb": 3916416,
+    "baseline": "SILVA 138.2 SSURef NR99 plus bundled culturomics type-strain 16S"
+  },
+  {
+    "status": "ok",
+    "run_accession": "DRR396885",
+    "mode": "16s",
+    "platform": "illumina",
+    "chemistry_threshold": "illumina",
+    "species_identity_threshold": 0.9865,
+    "genus_identity_threshold": 0.945,
+    "min_aligned_bp": 200,
+    "reads_processed": 100000,
+    "median_read_length": 301,
+    "region_label_from_median_length": "likely-V4",
+    "fraction_abundance_culturomics_species": 0.00428,
+    "fraction_resolved_species": 0.0007,
+    "fraction_resolved_genus": 0.0007,
+    "top_culturomics_species_resolved": [
+      [
+        "Alistipes senegalensis",
+        39
+      ],
+      [
+        "Lachnoclostridium edouardi",
+        7
+      ],
+      [
+        "Alistipes timonensis",
+        6
+      ],
+      [
+        "Oscillibacter massiliensis",
+        4
+      ],
+      [
+        "Angelakisella massiliensis",
+        3
+      ],
+      [
+        "Anaerotruncus massiliensis (ex Togo et al. 2026)",
+        2
+      ],
+      [
+        "Alistipes communis",
+        2
+      ],
+      [
+        "Alistipes ihumii",
+        2
+      ]
+    ],
+    "runtime_seconds": 47.4,
+    "max_rss_kb": 3897232,
+    "baseline": "SILVA 138.2 SSURef NR99 plus bundled culturomics type-strain 16S"
+  },
+  {
+    "status": "ok",
+    "run_accession": "DRR396910",
+    "mode": "16s",
+    "platform": "illumina",
+    "chemistry_threshold": "illumina",
+    "species_identity_threshold": 0.9865,
+    "genus_identity_threshold": 0.945,
+    "min_aligned_bp": 200,
+    "reads_processed": 100000,
+    "median_read_length": 301,
+    "region_label_from_median_length": "likely-V4",
+    "fraction_abundance_culturomics_species": 0.03297,
+    "fraction_resolved_species": 0.00368,
+    "fraction_resolved_genus": 0.00362,
+    "top_culturomics_species_resolved": [
+      [
+        "Dialister massiliensis",
+        222
+      ],
+      [
+        "Alistipes massiliensis",
+        61
+      ],
+      [
+        "Dakarella massiliensis",
+        20
+      ],
+      [
+        "Thermophilibacter provencensis",
+        19
+      ],
+      [
+        "Collinsella bouchesdurhonensis",
+        13
+      ],
+      [
+        "Megamonas funiformis",
+        13
+      ],
+      [
+        "Megasphaera massiliensis",
+        8
+      ],
+      [
+        "Oscillibacter massiliensis",
+        5
+      ]
+    ],
+    "runtime_seconds": 51.5,
+    "max_rss_kb": 3906372,
+    "baseline": "SILVA 138.2 SSURef NR99 plus bundled culturomics type-strain 16S"
+  },
+  {
+    "status": "ok",
+    "run_accession": "DRR396912",
+    "mode": "16s",
+    "platform": "illumina",
+    "chemistry_threshold": "illumina",
+    "species_identity_threshold": 0.9865,
+    "genus_identity_threshold": 0.945,
+    "min_aligned_bp": 200,
+    "reads_processed": 100000,
+    "median_read_length": 301,
+    "region_label_from_median_length": "likely-V4",
+    "fraction_abundance_culturomics_species": 0.00047,
+    "fraction_resolved_species": 0.0001,
+    "fraction_resolved_genus": 0.0001,
+    "top_culturomics_species_resolved": [
+      [
+        "Lachnoclostridium edouardi",
+        9
+      ],
+      [
+        "Leyella lascolaii",
+        1
+      ]
+    ],
+    "runtime_seconds": 51.0,
+    "max_rss_kb": 3894388,
+    "baseline": "SILVA 138.2 SSURef NR99 plus bundled culturomics type-strain 16S"
+  },
+  {
+    "status": "ok",
+    "run_accession": "DRR396915",
+    "mode": "16s",
+    "platform": "illumina",
+    "chemistry_threshold": "illumina",
+    "species_identity_threshold": 0.9865,
+    "genus_identity_threshold": 0.945,
+    "min_aligned_bp": 200,
+    "reads_processed": 100000,
+    "median_read_length": 301,
+    "region_label_from_median_length": "likely-V4",
+    "fraction_abundance_culturomics_species": 0.00997,
+    "fraction_resolved_species": 0.00245,
+    "fraction_resolved_genus": 0.00245,
+    "top_culturomics_species_resolved": [
+      [
+        "Megasphaera massiliensis",
+        157
+      ],
+      [
+        "Megamonas funiformis",
+        25
+      ],
+      [
+        "Alistipes massiliensis",
+        13
+      ],
+      [
+        "Alistipes senegalensis",
+        12
+      ],
+      [
+        "Sutterella massiliensis",
+        9
+      ],
+      [
+        "Oscillibacter massiliensis",
+        8
+      ],
+      [
+        "Merdimmobilis hominis",
+        5
+      ],
+      [
+        "Lachnoclostridium edouardi",
+        4
+      ]
+    ],
+    "runtime_seconds": 48.6,
+    "max_rss_kb": 3886192,
+    "baseline": "SILVA 138.2 SSURef NR99 plus bundled culturomics type-strain 16S"
+  },
+  {
+    "status": "ok",
+    "run_accession": "ERR6688887",
+    "mode": "16s",
+    "platform": "nanopore",
+    "chemistry_threshold": "illumina",
+    "species_identity_threshold": 0.9865,
+    "genus_identity_threshold": 0.945,
+    "min_aligned_bp": 800,
+    "reads_processed": 23055,
+    "median_read_length": 1426,
+    "region_label_from_median_length": "near-full-length",
+    "fraction_abundance_culturomics_species": 0.0,
+    "fraction_resolved_species": 0.0,
+    "fraction_resolved_genus": 0.0,
+    "top_culturomics_species_resolved": [],
+    "runtime_seconds": 412.0,
+    "max_rss_kb": 4309404,
+    "baseline": "SILVA 138.2 SSURef NR99 plus bundled culturomics type-strain 16S"
+  },
+  {
+    "status": "ok",
+    "run_accession": "ERR6688893",
+    "mode": "16s",
+    "platform": "nanopore",
+    "chemistry_threshold": "illumina",
+    "species_identity_threshold": 0.9865,
+    "genus_identity_threshold": 0.945,
+    "min_aligned_bp": 800,
+    "reads_processed": 26372,
+    "median_read_length": 1440,
+    "region_label_from_median_length": "near-full-length",
+    "fraction_abundance_culturomics_species": 0.0,
+    "fraction_resolved_species": 0.0,
+    "fraction_resolved_genus": 0.0,
+    "top_culturomics_species_resolved": [],
+    "runtime_seconds": 292.9,
+    "max_rss_kb": 4254796,
+    "baseline": "SILVA 138.2 SSURef NR99 plus bundled culturomics type-strain 16S"
+  },
+  {
+    "status": "ok",
+    "run_accession": "ERR6688896",
+    "mode": "16s",
+    "platform": "nanopore",
+    "chemistry_threshold": "illumina",
+    "species_identity_threshold": 0.9865,
+    "genus_identity_threshold": 0.945,
+    "min_aligned_bp": 800,
+    "reads_processed": 13496,
+    "median_read_length": 1425,
+    "region_label_from_median_length": "near-full-length",
+    "fraction_abundance_culturomics_species": 0.0,
+    "fraction_resolved_species": 0.0,
+    "fraction_resolved_genus": 0.0,
+    "top_culturomics_species_resolved": [],
+    "runtime_seconds": 238.6,
+    "max_rss_kb": 4232604,
+    "baseline": "SILVA 138.2 SSURef NR99 plus bundled culturomics type-strain 16S"
+  },
+  {
+    "status": "ok",
+    "run_accession": "ERR6688898",
+    "mode": "16s",
+    "platform": "nanopore",
+    "chemistry_threshold": "illumina",
+    "species_identity_threshold": 0.9865,
+    "genus_identity_threshold": 0.945,
+    "min_aligned_bp": 800,
+    "reads_processed": 23768,
+    "median_read_length": 1425,
+    "region_label_from_median_length": "near-full-length",
+    "fraction_abundance_culturomics_species": 0.0,
+    "fraction_resolved_species": 0.0,
+    "fraction_resolved_genus": 0.0,
+    "top_culturomics_species_resolved": [],
+    "runtime_seconds": 437.3,
+    "max_rss_kb": 4296176,
+    "baseline": "SILVA 138.2 SSURef NR99 plus bundled culturomics type-strain 16S"
+  },
+  {
+    "status": "ok",
+    "run_accession": "ERR6688900",
+    "mode": "16s",
+    "platform": "nanopore",
+    "chemistry_threshold": "illumina",
+    "species_identity_threshold": 0.9865,
+    "genus_identity_threshold": 0.945,
+    "min_aligned_bp": 800,
+    "reads_processed": 21212,
+    "median_read_length": 1426,
+    "region_label_from_median_length": "near-full-length",
+    "fraction_abundance_culturomics_species": 0.0,
+    "fraction_resolved_species": 0.0,
+    "fraction_resolved_genus": 0.0,
+    "top_culturomics_species_resolved": [],
+    "runtime_seconds": 367.8,
+    "max_rss_kb": 4297676,
+    "baseline": "SILVA 138.2 SSURef NR99 plus bundled culturomics type-strain 16S"
+  }
+]

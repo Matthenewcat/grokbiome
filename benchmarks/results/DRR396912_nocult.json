@@ -1,0 +1,25 @@
+{
+  "run_accession": "DRR396912",
+  "platform": "illumina",
+  "map": {
+    "seconds": 25.6,
+    "max_rss_kb": 3912004,
+    "reused": false
+  },
+  "scores": [
+    {
+      "mode": "strict",
+      "species_floor": 0.9865,
+      "reads": 100000,
+      "fraction_full_silva_library_species": 0.00027,
+      "fraction_resolved_by_culturomics": 0.00013,
+      "fraction_named_by_culturomics_genus": 0.0,
+      "top_resolved": [
+        [
+          "Parabacteroides merdae",
+          13
+        ]
+      ]
+    }
+  ]
+}

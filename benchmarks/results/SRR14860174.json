@@ -1,0 +1,52 @@
+{
+  "status": "ok",
+  "run_accession": "SRR14860174",
+  "mode": "shotgun",
+  "platform": "illumina",
+  "identity_threshold": 0.95,
+  "min_aligned_bp": 50,
+  "reads_processed": 2581770,
+  "fraction_abundance_culturomics_species": 0.038542162934730825,
+  "fraction_resolved_species": 0.03356302071834439,
+  "fraction_resolved_genus": 0.033561084062484266,
+  "fraction_resolved_bases": null,
+  "top_culturomics_species_resolved": [
+    [
+      "Prevotella merdae",
+      32119
+    ],
+    [
+      "Leyella lascolaii",
+      8823
+    ],
+    [
+      "Prevotellamassilia timonensis",
+      8579
+    ],
+    [
+      "Blautia massiliensis (ex Liu et al. 2021)",
+      2926
+    ],
+    [
+      "Prevotella marseillensis",
+      2792
+    ],
+    [
+      "Blautia phocaeensis",
+      2711
+    ],
+    [
+      "Mediterranea massiliensis",
+      2609
+    ],
+    [
+      "Bacteroides mediterraneensis",
+      2542
+    ]
+  ],
+  "runtime_seconds": 54.5,
+  "max_rss_kb": 11687532,
+  "baseline": "17 RefSeq assemblies for the species in benchmarks baseline SOURCES.tsv; not full GTDB",
+  "culturomics_assemblies_fasta": "benchmarks/cache/work/culturomics_genomes.fna",
+  "bases_resolved_note": "Base-weighted fraction was not computed; reads were counted equally."
+}

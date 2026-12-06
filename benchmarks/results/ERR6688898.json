@@ -1,0 +1,21 @@
+{
+  "status": "ok",
+  "run_accession": "ERR6688898",
+  "mode": "16s",
+  "platform": "nanopore",
+  "chemistry_threshold": "strict-9865",
+  "species_identity_threshold": 0.9865,
+  "genus_identity_threshold": 0.945,
+  "min_aligned_bp": 800,
+  "reads_processed": 23768,
+  "median_read_length": 1425,
+  "region_label_from_median_length": "near-full-length",
+  "fraction_abundance_culturomics_species": 0.0,
+  "fraction_resolved_species": 0.0,
+  "fraction_resolved_genus": 0.0,
+  "top_culturomics_species_resolved": [],
+  "runtime_seconds": 437.3,
+  "max_rss_kb": 4296176,
+  "baseline": "SILVA 138.2 SSURef NR99 plus bundled culturomics type-strain 16S",
+  "chemistry_note": "Flow cell not stated. Species calls use 98.65% identity and 800 bp minimum alignment."
+}

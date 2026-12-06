@@ -1,0 +1,41 @@
+{
+  "run_accession": "DRR396910",
+  "platform": "illumina",
+  "map": {
+    "seconds": 23.2,
+    "max_rss_kb": 3875628,
+    "reused": false
+  },
+  "scores": [
+    {
+      "mode": "strict",
+      "species_floor": 0.9865,
+      "reads": 100000,
+      "fraction_full_silva_library_species": 0.02874,
+      "fraction_resolved_by_culturomics": 0.01264,
+      "fraction_named_by_culturomics_genus": 3e-05,
+      "top_resolved": [
+        [
+          "Parabacteroides merdae",
+          963
+        ],
+        [
+          "Megamonas funiformis",
+          286
+        ],
+        [
+          "Megasphaera massiliensis",
+          10
+        ],
+        [
+          "Enorma massiliensis",
+          3
+        ],
+        [
+          "Senegalimassilia anaerobia",
+          2
+        ]
+      ]
+    }
+  ]
+}

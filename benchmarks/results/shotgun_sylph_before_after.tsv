@@ -1,0 +1,11 @@
+run	platform	before_minimap2_resolved_pct	before_minimap2_cult_abundance_pct	after_sylph_resolved_abundance_pct	after_sylph_cult_abundance_pct	uhgg_genomes_detected	seconds	max_rss_kb
+SRR14860069	illumina	0.7506	0.8852	0.0000	0.3151	11		
+SRR14860070	illumina	3.4194	3.6902	0.0000	0.0000	25		
+SRR14860071	illumina	0.5408	0.7165	0.0000	0.0000	17		
+SRR14860074	illumina	2.3913	2.8812	0.0000	0.0000	30		
+SRR14860174	illumina	3.3563	3.8542	0.0000	0.7883	64		
+SRR16329001	nanopore	0.0385	0.0390	0.0000	0.9331	58		
+SRR16328990	nanopore	0.0238	0.0239	0.0000	0.1557	162	13.6	1052168
+SRR16329002	nanopore	0.0465	0.0487	0.0000	0.0936	80	19.2	1028644
+SRR16329017	nanopore	0.0352	0.0355	0.0000	1.5434	93	17.2	1039992
+SRR16329006	nanopore	0.0370	0.0370	0.0000	1.5635	143	12.0	1048000

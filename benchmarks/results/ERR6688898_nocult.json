@@ -1,0 +1,42 @@
+{
+  "run_accession": "ERR6688898",
+  "platform": "nanopore",
+  "map": {
+    "seconds": 215.5,
+    "max_rss_kb": 4267708,
+    "reused": false
+  },
+  "scores": [
+    {
+      "mode": "strict-9865",
+      "species_floor": 0.9865,
+      "reads": 23768,
+      "fraction_full_silva_library_species": 0.0,
+      "fraction_resolved_by_culturomics": 0.0,
+      "fraction_named_by_culturomics_genus": 0.0,
+      "top_resolved": []
+    },
+    {
+      "mode": "r9-tolerant",
+      "species_floor": 0.9,
+      "reads": 23768,
+      "fraction_full_silva_library_species": 0.0006731740154830024,
+      "fraction_resolved_by_culturomics": 0.00029451363177381354,
+      "fraction_named_by_culturomics_genus": 0.0,
+      "top_resolved": [
+        [
+          "Clostridium saudiense",
+          3
+        ],
+        [
+          "Alistipes obesi",
+          3
+        ],
+        [
+          "Marseillibacter massiliensis",
+          1
+        ]
+      ]
+    }
+  ]
+}

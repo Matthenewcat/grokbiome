@@ -1,0 +1,188 @@
+[
+  {
+    "run_accession": "SRR14860069",
+    "status": "ok",
+    "n_bins": 2,
+    "assembly_bp": 5865162,
+    "n_resolved_by_culturomics": 0,
+    "n_already_in_uhgg": 2,
+    "fraction_resolved": 0.0,
+    "resolved": [],
+    "known": [
+      {
+        "bin": "bin.1.fa",
+        "uhgg_ani": 98.44,
+        "uhgg_af": 85.07,
+        "uhgg": "MGYG000001292",
+        "cult_ani": null,
+        "cult_af": null,
+        "cult": ""
+      },
+      {
+        "bin": "bin.2.fa",
+        "uhgg_ani": 99.69,
+        "uhgg_af": 90.37,
+        "uhgg": "MGYG000000246",
+        "cult_ani": null,
+        "cult_af": null,
+        "cult": ""
+      }
+    ]
+  },
+  {
+    "run_accession": "SRR14860070",
+    "status": "ok",
+    "n_bins": 7,
+    "assembly_bp": 19469828,
+    "n_resolved_by_culturomics": 0,
+    "n_already_in_uhgg": 4,
+    "fraction_resolved": 0.0,
+    "resolved": [],
+    "known": [
+      {
+        "bin": "bin.3.fa",
+        "uhgg_ani": 96.37,
+        "uhgg_af": 53.22,
+        "uhgg": "MGYG000002396",
+        "cult_ani": null,
+        "cult_af": null,
+        "cult": ""
+      },
+      {
+        "bin": "bin.4.fa",
+        "uhgg_ani": 96.92,
+        "uhgg_af": 73.98,
+        "uhgg": "MGYG000004692",
+        "cult_ani": null,
+        "cult_af": null,
+        "cult": ""
+      },
+      {
+        "bin": "bin.5.fa",
+        "uhgg_ani": 96.46,
+        "uhgg_af": 83.71,
+        "uhgg": "MGYG000001068",
+        "cult_ani": null,
+        "cult_af": null,
+        "cult": ""
+      },
+      {
+        "bin": "bin.6.fa",
+        "uhgg_ani": 97.62,
+        "uhgg_af": 80.63,
+        "uhgg": "MGYG000001334",
+        "cult_ani": null,
+        "cult_af": null,
+        "cult": ""
+      }
+    ]
+  },
+  {
+    "run_accession": "SRR14860071",
+    "status": "ok",
+    "n_bins": 4,
+    "assembly_bp": 8625225,
+    "n_resolved_by_culturomics": 0,
+    "n_already_in_uhgg": 3,
+    "fraction_resolved": 0.0,
+    "resolved": [],
+    "known": [
+      {
+        "bin": "bin.1.fa",
+        "uhgg_ani": 98.36,
+        "uhgg_af": 86.28,
+        "uhgg": "MGYG000001292",
+        "cult_ani": null,
+        "cult_af": null,
+        "cult": ""
+      },
+      {
+        "bin": "bin.2.fa",
+        "uhgg_ani": 98.47,
+        "uhgg_af": 80.64,
+        "uhgg": "MGYG000002396",
+        "cult_ani": null,
+        "cult_af": null,
+        "cult": ""
+      },
+      {
+        "bin": "bin.3.fa",
+        "uhgg_ani": 99.45,
+        "uhgg_af": 91.23,
+        "uhgg": "MGYG000000246",
+        "cult_ani": null,
+        "cult_af": null,
+        "cult": ""
+      }
+    ]
+  },
+  {
+    "run_accession": "SRR14860074",
+    "status": "ok",
+    "n_bins": 4,
+    "assembly_bp": 9391257,
+    "n_resolved_by_culturomics": 0,
+    "n_already_in_uhgg": 3,
+    "fraction_resolved": 0.0,
+    "resolved": [],
+    "known": [
+      {
+        "bin": "bin.1.fa",
+        "uhgg_ani": 98.86,
+        "uhgg_af": 92.56,
+        "uhgg": "MGYG000000048",
+        "cult_ani": null,
+        "cult_af": null,
+        "cult": ""
+      },
+      {
+        "bin": "bin.2.fa",
+        "uhgg_ani": 95.64,
+        "uhgg_af": 65.49,
+        "uhgg": "MGYG000001490",
+        "cult_ani": null,
+        "cult_af": null,
+        "cult": ""
+      },
+      {
+        "bin": "bin.4.fa",
+        "uhgg_ani": 95.96,
+        "uhgg_af": 83.05,
+        "uhgg": "MGYG000001068",
+        "cult_ani": null,
+        "cult_af": null,
+        "cult": ""
+      }
+    ]
+  },
+  {
+    "run_accession": "SRR14860174",
+    "status": "ok",
+    "n_bins": 5,
+    "assembly_bp": 18401623,
+    "n_resolved_by_culturomics": 0,
+    "n_already_in_uhgg": 2,
+    "fraction_resolved": 0.0,
+    "resolved": [],
+    "known": [
+      {
+        "bin": "bin.2.fa",
+        "uhgg_ani": 98.17,
+        "uhgg_af": 88.89,
+        "uhgg": "MGYG000001918",
+        "cult_ani": null,
+        "cult_af": null,
+        "cult": ""
+      },
+      {
+        "bin": "bin.5.fa",
+        "uhgg_ani": 98.31,
+        "uhgg_af": 84.1,
+        "uhgg": "MGYG000001918",
+        "cult_ani": null,
+        "cult_af": null,
+        "cult": ""
+      }
+    ]
+  }
+]

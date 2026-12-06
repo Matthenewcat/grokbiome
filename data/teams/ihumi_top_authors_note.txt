@@ -1,0 +1,10 @@
+IHUMI culturomics_flag yes: 376
+species with a description paper used in the counts: 355
+culturomics species omitted because no announcement or full description was found: 21
+ambiguous (undated) IHUMI species excluded from the counts: 166
+culturomics_flag no excluded: 30
+Counts are a lower bound for any author of an omitted species.
+Omitted species:
+Aedoeadaptatus coli; Candidatus Blastococcus massiliensis; Candidatus Dorea massiliensis; Candidatus Soleaferrea massiliensis; Candidatus Stoquefichus massiliensis; Candidatus Streptomyces massiliensis; Clostridium nigeriense; Heyndrickxia faecalis; Neoactinobaculum massiliense; Neofamilia massiliensis; Nigerium massiliense; Nocardia suismassiliense; Olsenella congonensis; Olsenella massiliensis; Olsenella phocaeensis; Olsenella urininfantis; Peptoniphilus duodeni; Porphyromonas vaginalis; Thermophilibacter mediterraneus; Thermophilibacter provencensis; Veillonella massiliensis
+Name merges:
+Bou Khalil J -> Bou Khalil JY; Brahimi S -> Brahimi SE; Diallo A -> Diallo AB; Diene S -> Diene SM; Durand G -> Durand GA; Fonkou MD -> Fonkou MDM; Jiman Fatani A -> Jiman Fatani AA; Pham TP -> Pham TPT; Sankar S -> Sankar SA; Seck E -> Seck EH; Togo A -> Togo AH
