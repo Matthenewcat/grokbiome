@@ -9,6 +9,7 @@ authors:
 repository-code: "https://github.com/Matthenewcat/grokbiome"
 version: 0.0.0
 date-released: 2026-12-06
+license: CC-BY-NC-ND-4.0
 keywords:
   - microbiome
   - culturomics
@@ -17,4 +18,4 @@ keywords:
 abstract: >-
   grokbiome annotates microbiome profiles with a sourced culturomics reference
   and optional narrative explanations from the Grok API. Counts and percentages
-  are computed by the code. A software license has not been chosen yet.
+  are computed by the code.

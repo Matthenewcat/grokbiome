@@ -9,6 +9,7 @@ description = "Annotate microbiome profiles with an IHU culturomics reference an
 readme = "README.md"
 requires-python = ">=3.11"
 authors = [{name = "Matthieu Million"}]
+license = "CC-BY-NC-ND-4.0"
 keywords = ["microbiome", "culturomics", "16S", "metagenomics", "grok"]
 classifiers = [
   "Development Status :: 4 - Beta",

@@ -8,7 +8,7 @@ Suggested repository name: **grokbiome**.
 
 This is not a clinical tool. Do not use it to diagnose or treat anyone.
 
-A software license has not been chosen yet. See [License](#license).
+Licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). See [License](#license).
 
 Maintained by Matthieu Million, IHU Méditerranée Infection.
 
@@ -199,7 +199,9 @@ print(result["culturomics_abundance"]["fraction_of_abundance"])
 
 ## License
 
-A license for this repository has not been chosen yet. There is no `LICENSE` file. Do not assume a default open-source license. Third-party records keep their own terms: NCBI sequence data are US government works, and the few fields copied from an individual LPSN page are CC BY-SA 4.0 (cite Freese et al., Nucleic Acids Research 2026, DOI 10.1093/nar/gkaf1110). Trait sentences are quoted from the papers named in `traits.jsonl`.
+This project is licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) (Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International). Share and cite, no modification, no commercial use; for other uses contact the author. The full legal text is in [LICENSE](LICENSE).
+
+Underlying public data (GenBank/ENA, publications, IJSEM lists) stay under their own terms. NCBI sequence data are US government works, and the few fields copied from an individual LPSN page are CC BY-SA 4.0 (cite Freese et al., Nucleic Acids Research 2026, DOI 10.1093/nar/gkaf1110). Trait sentences are quoted from the papers named in `traits.jsonl`.
 
 To cite the software, use `CITATION.cff`. The author is Matthieu Million, IHU Méditerranée Infection.
 

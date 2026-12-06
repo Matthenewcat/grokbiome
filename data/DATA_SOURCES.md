@@ -42,4 +42,4 @@ On 2026-12-06 the manifest has 335 lists (113 validation, 219 notification, 3 co
 
 ## Licenses
 
-A license for this repository has not been chosen yet. NCBI taxonomy and assembly records are US government work. LPSN excerpts used for the spotlight species are CC BY-SA 4.0; cite Freese et al., Nucleic Acids Research 2026, DOI 10.1093/nar/gkaf1110, and link each LPSN page stored on the record. Access date: 2026-12-06. The trait file quotes only sentences taken from the papers cited on each row.
+This repository is licensed under CC BY-NC-ND 4.0. NCBI taxonomy and assembly records are US government work. LPSN excerpts used for the spotlight species are CC BY-SA 4.0; cite Freese et al., Nucleic Acids Research 2026, DOI 10.1093/nar/gkaf1110, and link each LPSN page stored on the record. Access date: 2026-12-06. The trait file quotes only sentences taken from the papers cited on each row.
