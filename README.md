@@ -16,6 +16,12 @@ Maintained by Matthieu Million, IHU Méditerranée Infection.
 
 Most reference databases still miss part of the human microbiota that has been isolated and named by culturomics. A profile can therefore look "unknown" for organisms that already have a type strain, a 16S gene, and sometimes a genome. grokbiome keeps a sourced list of those taxa and measures how much of a sample they explain, on Illumina or Nanopore 16S data and on Illumina or Nanopore shotgun data, including MAGs.
 
+## Author
+
+Matthieu Million
+
+[Grokipedia](https://grokipedia.com/page/Matthieu_Million) · [ORCID](https://orcid.org/0000-0002-5556-6947) · [Google Scholar](https://scholar.google.com/citations?user=f29ZapAAAAAJ) · [ResearchGate](https://www.researchgate.net/profile/Matthieu-Million-2)
+
 ## About the author
 
 Matthieu Million, MD, PhD, is PU-PH in infectious diseases at IHU Méditerranée Infection (Aix-Marseille Université, Marseille, France). His work includes the culturomics description of human-associated bacteria. The genus *Millionella* was named for him. LPSN gives the etymology as: *Mil.lio.nel'la.* N.L. fem. dim. n. *Millionella*, in honor of French microbiologist Matthieu Million, who was the pioneer (2010) of the culturomics revolution (Mailhe et al., New Microbes and New Infections 2017;17:11–12, DOI [10.1016/j.nmni.2016.11.016](https://doi.org/10.1016/j.nmni.2016.11.016)). *Pseudomonas millioni* (Sarr et al. 2026, DOI [10.1016/j.nmni.2026.101846](https://doi.org/10.1016/j.nmni.2026.101846)) is likewise named in his honor, for work on the human microbiota and malnutrition. He wrote the *Fournierella* chapter of Bergey's Manual. The current name of that organism in this library is *Allofournierella massiliensis*; *Fournierella massiliensis* is retained as the basonym and is an illegitimate but validly published name (LPSN).
